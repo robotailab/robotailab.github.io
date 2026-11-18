@@ -1,0 +1,24 @@
+# Jekyll build output
+_site/
+
+# Bundler
+.bundle/
+vendor/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Ruby
+.ruby-gemset
+
+# Node
+node_modules/
+
+# VSCode
+.vscode/
+
+# IntelliJ
+.idea/

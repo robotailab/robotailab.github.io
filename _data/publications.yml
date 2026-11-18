@@ -1,0 +1,295 @@
+- id: intl-journals
+  title: International Journals
+  items:
+    - year: 2026
+      text: 'Yuri Song, Yeonjin Kim, and Junghyun Oh*, "Priority-aware human-in-the-loop replanning for instruction-conditioned object retrieval in dynamic fire environments," <em>International Journal of Control, Automation and Systems</em>, accepted.'
+    - year: 2026
+      text: 'Jusang Jeong and Junghyun Oh, "Noise-aware event-based image reconstruction using 3D Gaussian splatting under degraded imaging conditions," <em>IET Image Processing</em>, vol. 20, no. 1, Art. no. e70487, Dec. 2026.'
+    - year: 2026
+      text: 'I Made Putra Arya Winata and Junghyun Oh*, "Uncertainty-calibrated Hamilton-Jacobi value learning for safe crowd navigation," <em>IEEE Robotics and Automation Letters</em>, vol. 11, no. 11, pp. 13143–13150, Nov. 2026.'
+    - year: 2026
+      text: 'Ill-Woo Park, Junghyun Oh, and Suhan Park*, "Mechanical design of a giant human riding biped humanoid robot, Method II," <em>International Journal of Humanoid Robotics</em>, vol. 23, no. 2, Art. no. 2650002, Mar. 2026.'
+    - year: 2025
+      text: 'Woonghee Lee, I Made Putra Arya Winata, Donghyun Lee, and Junghyun Oh*, "Dynamic prioritization and adaptive path planning for indoor multi-object navigation," <em>International Journal of Control, Automation and Systems</em>, vol. 23, no. 12, pp. 3576–3586, Dec. 2025.'
+    - year: 2025
+      text: 'Donghyun Lee, I Made Putra Arya Winata, Beomsu Cho, and Junghyun Oh*, "AKG-VO: Adaptive keyframe generation method for improving visual odometry in autonomous vehicles," <em>Advanced Intelligent Systems</em>, vol. 7, no. 12, Art. no. 2401119, Dec. 2025.'
+    - year: 2025
+      text: 'Jinhoon Wang, Jusang Jeong, and Junghyun Oh*, "Improving structure-from-motion and rendering quality for thermal image-based 3D Gaussian splatting," <em>IEEE Access</em>, vol. 13, pp. 149450–149461, Aug. 2025.'
+    - year: 2024
+      text: 'I Made Putra Arya Winata and Junghyun Oh*, "Lightweight extraction and segmentation with ghost convolutional and attention module integration for visual SLAM," <em>International Journal of Control, Automation and Systems</em>, vol. 22, no. 12, pp. 3595–3605, Dec. 2024.'
+    - year: 2024
+      text: 'Changwan Han, I Made Putra Arya Winata, and Junghyun Oh*, "LiDAR point inpainting model using smoothness loss for SLAM in dynamic environments," <em>International Journal of Advanced Robotic Systems</em>, vol. 21, no. 6, Art. no. 17298806241297424, Dec. 2024.'
+    - year: 2024
+      text: 'Jihoon Jung, Donggil You, Kooksun Lee, and Junghyun Oh*, "3D radiation mapping using Gaussian process regression with intensity projection," <em>Advanced Intelligent Systems</em>, vol. 6, no. 7, Art. no. 2300820, Jul. 2024.'
+    - year: 2023
+      text: 'Donggil You, Jihoon Jung, and Junghyun Oh*, "Enhancing low-light images for monocular visual odometry in challenging lighting conditions," <em>International Journal of Control, Automation and Systems</em>, vol. 21, no. 11, pp. 3528–3539, Nov. 2023.'
+    - year: 2023
+      text: 'Hyeongjun Jeon and Junghyun Oh*, "SP-VO: RGB-D visual odometry using static parts toward dynamic environments," <em>IEEE Access</em>, vol. 11, pp. 47202–47211, May 2023.'
+    - year: 2022
+      text: 'Changwan Han†, Hyeongjun Jeon†, Junghyun Oh, and Heungjae Lee*, "Dynamic order picking method for multi-UAV system in intelligent warehouse," <em>Remote Sensing</em>, vol. 14, no. 23, Art. no. 6106, Dec. 2022.'
+    - year: 2022
+      text: 'Minhan Yoon, Wonkeun Yu, Junghyun Oh, and Heungjae Lee*, "A study on the harmonic resonance during energizing primary, restorative transmission systems: Korean power system case," <em>Energies</em>, vol. 15, no. 1, Art. no. 290, Jan. 2022.'
+    - year: 2021
+      text: 'Heungjae Lee, Wonkun Yu, Junghyun Oh*, Hyungsuk Kim, and Jinyoung Kim, "Development of an intelligent voltage control system for bulk power systems," <em>Applied Sciences</em>, vol. 11, no. 19, Art. no. 9233, Oct. 2021.'
+    - year: 2021
+      text: 'Seung Hwan Lee, Jung Hyun Oh*, and Ye Chan An, "A new range-only measurement-based glass line feature extraction method," <em>Electronics Letters</em>, vol. 57, no. 21, pp. 804–806, Oct. 2021.'
+    - year: 2021
+      text: 'Junghyun Oh and Gyuho Eoh*, "Variational Bayesian approach to condition-invariant feature extraction for visual place recognition," <em>Applied Sciences</em>, vol. 11, no. 19, Art. no. 8976, Sep. 2021.'
+    - year: 2021
+      text: 'Junghyun Oh, Changwan Han, and Seunghwan Lee*, "Condition-invariant robot localization using global sequence alignment of deep features," <em>Sensors</em>, vol. 21, no. 12, Art. no. 4103, Jun. 2021.'
+    - year: 2019
+      text: 'Heung-Jae Lee, Seong-Su Jhang, Won-Kun Yu*, and Jung-Hyun Oh, "Artificial neural network control of battery energy storage system to damp-out inter-area oscillations in power systems," <em>Energies</em>, vol. 12, no. 17, Art. no. 3372, Sep. 2019.'
+    - year: 2017
+      text: 'Beom H. Lee, Jae D. Jeon*, and Jung H. Oh, "Velocity obstacle based local collision avoidance for a holonomic elliptic robot," <em>Autonomous Robots</em>, vol. 41, no. 6, pp. 1347–1363, Aug. 2017.'
+    - year: 2017
+      text: 'Gyuho Eoh*, Jae D. Jeon, Jung H. Oh, and Beom H. Lee, "Cooperative object transportation using parallel line formation with a circular shift," <em>Robotica</em>, vol. 35, no. 6, pp. 1341–1364, Jun. 2017.'
+    - year: 2017
+      text: 'J. H. Oh* and B. H. Lee, "Dynamic programming approach to visual place recognition in changing environments," <em>Electronics Letters</em>, vol. 53, no. 6, pp. 391–393, Mar. 2017.'
+    - year: 2016
+      text: 'Seung-Hwan Lee, Jung H. Oh, and Beom H. Lee*, "Improved unscented FastSLAM using geometric information of particles," <em>International Journal of Mechanical Engineering and Robotics Research</em>, vol. 5, no. 1, pp. 43–46, Jan. 2016.'
+    - year: 2015
+      text: 'Jung H. Oh*, Seung-Hwan Lee, and Beom H. Lee, "Accurate visual loop-closure detection using bag-of-words for multiple robots," <em>Journal of Automation and Control Engineering</em>, vol. 3, no. 5, pp. 354–359, Oct. 2015.'
+    - year: 2015
+      text: 'Jung H. Oh*, Gyuho Eoh, and Beom H. Lee, "Appearance-based place recognition using whole-image BRISK for collaborative multi-robot localization," <em>International Journal of Mechanical Engineering and Robotics Research</em>, vol. 4, no. 3, pp. 264–268, Jul. 2015.'
+    - year: 2015
+      text: 'J. H. Oh*, J. D. Jeon, and B. H. Lee, "Place recognition for visual loop-closures using similarities of object graphs," <em>Electronics Letters</em>, vol. 51, no. 1, pp. 44–46, Jan. 2015.'
+    - year: 2014
+      text: 'Doojin Kim*, Jung H. Oh, and Beom H. Lee, "Object recognition using image warping in an intelligent space," <em>Journal of Industrial and Intelligent Information</em>, vol. 2, no. 1, pp. 31–34, Mar. 2014.'
+    - year: 2014
+      text: 'Jung H. Oh*, Doojin Kim, and Beom H. Lee, "An indoor localization system for mobile robots using an active infrared positioning sensor," <em>Journal of Industrial and Intelligent Information</em>, vol. 2, no. 1, pp. 35–38, Mar. 2014.'
+    - year: 2013
+      text: 'Gyuho Eoh*, Jeong H. Oh, Seung-Hwan Lee, and Beom H. Lee, "Cooperative object transportation using connected robots," <em>Applied Mechanics and Materials</em>, vols. 313–314, pp. 903–907, Mar. 2013.'
+    - year: 2013
+      text: 'Gyuho Eoh*, Kongwoo Lee, Jeong H. Oh, Seung-Hwan Lee, and Beom H. Lee, "Cooperative multiple-object towing with linked robots," <em>Journal of Communication and Computer</em>, vol. 10, no. 3, pp. 385–393, Mar. 2013.'
+
+- id: domestic-journals
+  title: Domestic Journals
+  items:
+    - year: 2026
+      text: '오상철, 송유리, I Made Putra Arya Winata, 오정현, "국소 가시성 인식을 고려한 능동 3차원 재구성을 위한 계층적 시점 정밀화," <em>제어로봇시스템학회논문지</em>, 제32권 제8호, 1107–1112쪽, 2026년 8월.'
+    - year: 2026
+      text: '한상민, 오정현, "무인전투체계의 인지적 자율성 확보 및 한국 육군 적용방안에 대한 연구," <em>국방로봇학회논문집</em>, 제5권 제3호, 26–35쪽, 2026년 7월.'
+    - year: 2025
+      text: '오정현, "Physical AI의 개념과 핵심 기술 및 미래 전망," <em>한국콘텐츠학회지</em>, 제23권 제2호, 13–21쪽, 2025년 12월.'
+    - year: 2025
+      text: '한상민, 오정현, "UGV의 인지적 자율성 향상을 위한 LLM 기반 전술 AI 프레임워크 설계 전략," <em>국방로봇학회논문집</em>, 제4권 제4호, 20–35쪽, 2025년 10월.'
+    - year: 2025
+      text: 'I Made Putra Arya Winata, 이동현, Ida Bagus Dwiweka Naratama, 오정현, "Leveraging large language model assistance on explicit object target prediction and navigation in unseen area," <em>제어로봇시스템학회논문지</em>, 제31권 제8호, 888–893쪽, 2025년 8월.'
+    - year: 2025
+      text: '정주상, 이동현, I Made Putra Arya Winata, 유수정, 오정현, "스테레오 RGB-E를 이용한 동적 환경에서 강인한 SLAM 방법," <em>로봇학회논문지</em>, 제20권 제2호, 260–267쪽, 2025년 6월.'
+    - year: 2025
+      text: '왕진훈, 정주상, 조범수, I Made Putra Arya Winata, 오정현, "열화상 이미지를 활용한 Gaussian Splatting 기반의 저조도 3D 렌더링 개선 방법," <em>로봇학회논문지</em>, 제20권 제1호, 104–111쪽, 2025년 3월.'
+    - year: 2023
+      text: '정지훈, 유동길, 오정현, "가우시안 프로세스 회귀와 OctoMap을 이용한 3차원 방사선 지도 제작," <em>제어로봇시스템학회논문지</em>, 제29권 제4호, 320–324쪽, 2023년 4월.'
+    - year: 2023
+      text: '유동길, 정지훈, 전형준, 한창완, 박일우, 오정현, "저조도 환경에서 Visual SLAM을 위한 이미지 개선 방법," <em>로봇학회논문지</em>, 제18권 제1호, 66–71쪽, 2023년 3월.'
+    - year: 2020
+      text: '이흥재, 오정현, "확장된 토폴로지를 갖는 배전변전소의 지능형 고장복구 알고리즘의 연구," <em>전기학회논문지</em>, 제69권 제6호, 846–854쪽, 2020년 6월.'
+    - year: 2019
+      text: '오정현, 이범희, "Deep convolutional auto-encoder를 이용한 환경 변화에 강인한 장소 인식," <em>로봇학회논문지</em>, 제14권 제1호, 8–13쪽, 2019년 3월.'
+
+- id: intl-confs
+  title: International Conferences
+  items:
+    - year: 2026
+      text: 'Yuri Song, Yeonjin Kim, and Junghyun Oh*, "Human-in-the-loop replanning for instruction-guided object retrieval in fire environments," in <em>Proceedings of the International Conference on Control, Automation and Systems</em>, 2026, pp. 2718–2720.'
+    - year: 2026
+      text: 'Sangcheol Oh and Junghyun Oh*, "Reliability-weighted active Gaussian reconstruction under camera pose uncertainty," in <em>Proceedings of the International Conference on Control, Automation and Systems</em>, 2026, pp. 2601–2606.'
+    - year: 2026
+      text: 'I Made Putra Arya Winata, Anggra Anwari, and Junghyun Oh*, "Motion-aware LiDAR adaptation with an inflated unsafe set for multi-agent safe navigation," in <em>Proceedings of the International Conference on Control, Automation and Systems</em>, 2026, pp. 1740–1745.'
+    - year: 2026
+      text: 'Ida Bagus Dwiweka Naratama, I Made Putra Arya Winata, and Junghyun Oh*, "Latent flow matching for uncertainty-aware 3D scene graph completion from partial robot observations," in <em>Proceedings of the International Conference on Control, Automation and Systems</em>, 2026, pp. 9–14.'
+    - year: 2026
+      text: 'I Made Putra Arya Winata, Sangcheol Oh, and Junghyun Oh, "Reachability on navigation for multi-robot systems with time-varying expanding obstacle," in <em>Proceedings of the Asian Control Conference</em>, Bali, Indonesia, Jun. 17–21, 2026, pp. 1263–1268.'
+    - year: 2025
+      text: 'I Made Putra Arya Winata, Donghyun Lee, Ida Bagus Dwiweka Naratama, and Junghyun Oh, "Attention-guided semantic navigation learning from pose, goal text, and visual via exponential reward functions," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Incheon, South Korea, Nov. 4–7, 2025, pp. 139–144.'
+    - year: 2025
+      text: 'Woonghee Lee, I Made Putra Arya Winata, Donghyun Lee, and Junghyun Oh, "Dynamic target prioritization and adaptive path planning for indoor multi-object navigation," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Incheon, South Korea, Nov. 4–7, 2025, pp. 133–135.'
+    - year: 2024
+      text: 'Donghyun Lee, Jinhoon Wang, Beomsu Cho, and Junghyun Oh, "Enhancing neural implicit representation based SLAM performance through depth image smoothing utilizing depth aware gradients," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Jeju, South Korea, Oct. 29–Nov. 1, 2024, pp. 1556–1559.'
+    - year: 2024
+      text: 'Jinhoon Wang, Woonghee Lee, I Made Putra Arya Winata, and Junghyun Oh, "Similar image avoidance policy based on image similarity measurement for next best view," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Jeju, South Korea, Oct. 29–Nov. 1, 2024, pp. 1552–1555.'
+    - year: 2024
+      text: 'Jusang Jeong, Beomsu Cho, and Junghyun Oh, "EOGS: Event only 3D Gaussian splatting for 3D reconstruction," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Jeju, South Korea, Oct. 29–Nov. 1, 2024, pp. 1550–1551.'
+    - year: 2023
+      text: 'Donggil You, Jihoon Jung, Jusang Jeong, and Junghyun Oh, "Enhancing depth image with richer convolution feature for improved perception," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Yeosu, South Korea, Oct. 17–20, 2023, pp. 1866–1869.'
+    - year: 2023
+      text: 'Jihoon Jung, Donggil You, Woonghee Lee, and Junghyun Oh, "PR-ShadowNet: Shadow removal for long-term place recognition," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Yeosu, South Korea, Oct. 17–20, 2023, pp. 852–855.'
+    - year: 2022
+      text: 'Changwan Han, Hyeongjun Jeon, Donggil You, and Junghyun Oh, "Detection of moving objects in complex urban environments based on residual-image and segment," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Busan, South Korea, Nov. 27–Dec. 1, 2022, pp. 700–701.'
+    - year: 2022
+      text: 'Hyeongjun Jeon, Changwan Han, Donggil You, and Junghyun Oh, "RGB-D visual SLAM algorithm using scene flow and conditional random field in dynamic environments," in <em>Proceedings of the International Conference on Control, Automation, and Systems</em>, Busan, South Korea, Nov. 27–Dec. 1, 2022, pp. 129–134.'
+    - year: 2021
+      text: 'Chan Hyeok Kim and Junghyun Oh, "Dynamic window approach to coverage path planning for mobile robots with limited visibility," presented at the <em>International Conference on Control, Automation, and Systems Workshop</em>, Jeju, South Korea, Oct. 12–15, 2021.'
+    - year: 2020
+      text: 'Junghyun Oh, Chan Hyeok Kim, and Dong Gyu Lee, "Coverage planning for security robots with limited field of view," presented at the <em>International Conference on Control, Automation, and Systems Workshop</em>, Busan, South Korea, Oct. 13–16, 2020.'
+    - year: 2020
+      text: 'Junghyun Oh and Heungjae Lee, "Object-based place recognition for mobile robots using Laplace’s rule of succession," in <em>Proceedings of the International Conference on Computer and Automation Engineering</em>, Sydney, Australia, Feb. 14–16, 2020, pp. 200–204.'
+    - year: 2019
+      text: 'Junghyun Oh and Heungjae Lee, "Global alignment of deep features for robot localization in changing environment," in <em>Proceedings of the European Conference on Electrical Engineering and Computer Science</em>, Athens, Greece, Dec. 28–30, 2019, pp. 72–75.'
+    - year: 2019
+      text: 'Heungjae Lee and Junghyun Oh, "Restoration aid expert system for power system," in <em>Proceedings of the International Conference on Power, Energy and Electrical Engineering</em>, London, UK, Dec. 19–21, 2019, vol. 152.'
+    - year: 2017
+      text: 'Junghyun Oh and Beom Hee Lee, "Object map building on various terrains for a wheeled mobile robot," in <em>Proceedings of the IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems</em>, Daegu, South Korea, Nov. 16–18, 2017, pp. 378–383.'
+    - year: 2017
+      text: 'Kyunghoon Cho, Geonho Cha, Junghyun Oh, Beom Hee Lee, and Songhwai Oh, "Surface recognition using Dash robot," in <em>Proceedings of the International Conference on Control, Automation and Systems</em>, Jeju, South Korea, Oct. 18–21, 2017, pp. 1680–1681.'
+    - year: 2016
+      text: 'Junghyun Oh, Hunsue Lee, and Beom Hee Lee, "Unsupervised feature learning for sequence-based loop closure detection in changing environments," in <em>Proceedings of the International Conference on Control, Automation and Systems</em>, Gyeongju, South Korea, Oct. 16–19, 2016, pp. 1518–1520.'
+    - year: 2016
+      text: 'Wonsok Yoo, Jae Do Jeon, Junghyun Oh, and Beom Hee Lee, "Loop closure detection with 2D laser range finder for graph SLAM in indoor environments," in <em>Proceedings of the International Conference on Control, Automation and Systems</em>, Gyeongju, South Korea, Oct. 16–19, 2016, pp. 1514–1517.'
+    - year: 2016
+      text: 'Hunsue Lee, Junghyun Oh, Jae Do Jeon, and Beom Hee Lee, "Efficient deployment of energy-constrained unmanned aerial vehicles in 3-dimensional space," in <em>Proceedings of the International Conference on Informatics in Control, Automation, and Robotics</em>, Lisbon, Portugal, Jul. 29–31, 2016, pp. 446–451.'
+    - year: 2015
+      text: 'Hunsue Lee, Junghyun Oh, and Beom Hee Lee, "Design and implementation for multiple-robot deployment in intelligent space," in <em>Proceedings of the IEEE International Conference on Emerging Technologies and Factory Automation</em>, Luxembourg, Luxembourg, Sep. 8–11, 2015, pp. 1–4.'
+
+- id: domestic-confs
+  title: Domestic Conferences
+  items:
+    - year: 2026
+      text: '안병규, 오상철, 오정현, "환경 특성 및 초기 자세 오차에 따른 GICP 기반 3차원 LiDAR 포인트 클라우드 정합 성능 분석," <em>정보및제어학술대회</em>, 2026년 11월, 463–464쪽.'
+    - year: 2026
+      text: 'I Made Putra Arya Winata, 김연진, Anggra Anwari, 오정현, "운동 예측 기반 확장 제어 배리어 함수를 이용한 안전한 다중 에이전트 시스템," <em>제어로봇시스템학회학술대회</em>, 2026년 7월, 154–155쪽.'
+    - year: 2026
+      text: '송유리, 오상철, Ida Bagus Dwiweka Naratama, 오정현, "화재 전파 예측 시공간 그래프 신경망을 이용한 재난 구조 에이전트," <em>제어로봇시스템학회학술대회</em>, 2026년 7월, 127–128쪽.'
+    - year: 2026
+      text: 'Ida Bagus Dwiweka Naratama, I Made Putra Arya Winata, 오상철, 송유리, 오정현, "객체 목표 내비게이션을 위한 명시적 지도 예측의 탐사 기반 전환," <em>제어로봇시스템학회학술대회</em>, 2026년 7월, 125–126쪽.'
+    - year: 2026
+      text: '오상철, 송유리, I Made Putra Arya Winata, 오정현, "국소 가시성 인식을 고려한 능동 3차원 재구성을 위한 계층적 시점 정밀화," <em>제어로봇시스템학회학술대회</em>, 2026년 7월, 51–55쪽.'
+    - year: 2026
+      text: 'Ida Bagus Dwiweka Naratama, I Made Putra Arya Winata, 송유리, 오정현, "VQ-LaMa: 효율적 탐사를 위한 이산적 의미 지도 인페인팅," <em>한국로봇종합학술대회</em>, 2026년 2월, 858–860쪽.'
+    - year: 2026
+      text: '송유리, 조범수, I Made Putra Arya Winata, 오정현, "실내 가스 누출원 위치 추정을 위한 근접도 보정 탐사 방법," <em>한국로봇종합학술대회</em>, 2026년 2월, 666–667쪽.'
+    - year: 2026
+      text: '강순혁, 김선국, 위민재, 진철호, 오정현, "베이지안 추론과 비전 인지를 결합한 LLM 기반 자율 탐색 모바일 로봇," <em>한국로봇종합학술대회</em>, 2026년 2월, 13–16쪽.'
+    - year: 2026
+      text: '조범수, 오상철, 송유리, 오정현, "효율적 능동 재구성을 위한 동적 거리 비용 기반 탐사 방법," <em>한국로봇종합학술대회</em>, 2026년 2월, 5–6쪽.'
+    - year: 2025
+      text: 'Ida Bagus Dwiweka Naratama, 송유리, 오정현, "Integrated simulation framework for construction-site quadruped navigation," <em>한국건설관리학회정기학술발표대회</em>, 2025년 11월, 273–274쪽.'
+    - year: 2025
+      text: '고건우, 안수진, 유희성, 선찬우, 오정현, "파이프의 효율적 관리를 위한 원격 탐사 로봇," <em>제어로봇시스템학회학술대회</em>, 2025년 6월, 1030–1031쪽.'
+    - year: 2025
+      text: '강순혁, 위민재, 진철호, 김선국, 오정현, "LLM 기반 특정 대상 탐색을 위한 자율주행 모바일 로봇," <em>제어로봇시스템학회학술대회</em>, 2025년 6월, 1028–1029쪽.'
+    - year: 2025
+      text: '조범수, 왕진훈, 이동현, 송유리, 오정현, "3D Scene Graph 노드 관리를 위한 LLM 입력 토큰 조절 방법," <em>제어로봇시스템학회학술대회</em>, 2025년 6월, 849–850쪽.'
+    - year: 2025
+      text: '이동현, 이웅희, 왕진훈, 조범수, 오정현, "복잡한 실내 환경에서의 객체 내비게이션을 위한 의미론적 지도 향상 방법," <em>제어로봇시스템학회학술대회</em>, 2025년 6월, 649–650쪽.'
+    - year: 2025
+      text: 'I Made Putra Arya Winata, 이동현, Ida Bagus Dwiweka Naratama, 오정현, "명시적 객체 위치 예측 및 미지 영역 탐색에서의 LLM 활용 방법," <em>제어로봇시스템학회학술대회</em>, 2025년 6월, 644–648쪽.'
+    - year: 2025
+      text: '이동현, 이웅희, 왕진훈, 송유리, 오정현, "가우시안 스플래팅 SLAM을 위한 저조도 이미지 개선 방법," <em>한국로봇종합학술대회</em>, 2025년 2월, 1157–1158쪽.'
+    - year: 2025
+      text: 'I Made Putra Arya Winata, 왕진훈, 강순혁, 오정현, "장소 인식을 위한 시각 언어 모델 추출 기반 교차 시점 접근법," <em>한국로봇종합학술대회</em>, 2025년 2월, 422–423쪽.'
+    - year: 2025
+      text: '조범수, 정주상, 이동현, 왕진훈, 오정현, "가우시안 스플래팅 기반 SLAM 성능 향상을 위한 슬라이딩 윈도우를 활용한 서브맵 생성 방법," <em>한국로봇종합학술대회</em>, 2025년 2월, 403–404쪽.'
+    - year: 2025
+      text: '정윤석, 염준우, 홍소현, 오정현, "스워브 드라이브와 6D 자세 추정을 활용한 킥보드 자동 수거 시스템," <em>한국로봇종합학술대회</em>, 2025년 2월, 343–346쪽.'
+    - year: 2024
+      text: '정윤석, 염준우, 홍소현, 고우빈, 오정현, "킥보드 수거 로봇 시스템," <em>제어로봇시스템학회학술대회</em>, 2024년 7월, 1010–1011쪽.'
+    - year: 2024
+      text: '이일주, 장유선, 안준호, 최은선, 오정현, "로버 플랫폼에서 매니퓰레이터를 이용한 효율적인 토크 제어를 위한 동적 무게 중심 조정," <em>제어로봇시스템학회학술대회</em>, 2024년 7월, 994–995쪽.'
+    - year: 2024
+      text: 'I Made Putra Arya Winata, 이웅희, 조범수, 오정현, "Lightweight Semantic Segmentation based on Attention Module for Visual SLAM," <em>제어로봇시스템학회학술대회</em>, 2024년 7월, 474–480쪽.'
+    - year: 2024
+      text: '왕진훈, 염준우, 박효진, 최나은, 송유리, 오정현, "Active 3D Reconstruction을 위한 효율적인 경로 계획: 비용함수 가중치 조정에 기반한 접근," <em>제어로봇시스템학회학술대회</em>, 2024년 7월, 472–473쪽.'
+    - year: 2024
+      text: '이웅희, 왕진훈, 송유리, 홍성진, 오정현, "유니티 기반 지도 작성 및 사용자 위치 실시간 시각화," <em>제어로봇시스템학회학술대회</em>, 2024년 7월, 203–204쪽.'
+    - year: 2024
+      text: '이동현, 정주상, 조범수, 정지훈, 오정현, "디퓨전 모델 기반 이동 카메라 프레임 보간 방법," <em>제어로봇시스템학회학술대회</em>, 2024년 7월, 201–202쪽.'
+    - year: 2024
+      text: '정주상, 정지훈, 이동현, 오정현, "이벤트 기반의 가우시안 스플래팅," <em>제어로봇시스템학회학술대회</em>, 2024년 7월, 192–198쪽.'
+    - year: 2024
+      text: '정지훈, 유동길, 김진영, 양지민, 이국선, 오정현, "교차 모달 장소 인식을 위한 생성 모델의 비교 및 분석," <em>한국로봇종합학술대회</em>, 2024년 2월, 514–515쪽.'
+    - year: 2024
+      text: '정주상, 염준우, 이웅희, 왕진훈, 이동현, 오정현, "향상된 Visual odometry를 위한 반사광 제거 방법," <em>한국로봇종합학술대회</em>, 2024년 2월, 15–16쪽.'
+    - year: 2023
+      text: '유동길, 정지훈, 이웅희, 오정현, "Visual Odometry를 위한 CycleGAN과 SSIM-loss 기반의 저조도 이미지 개선 방법," <em>제어로봇시스템학회학술대회</em>, 2023년 6월, 903–904쪽.'
+    - year: 2023
+      text: '이재원, 주효석, 안충길, 김혜도, 오정현, "다중 자율 로봇 주차 시스템," <em>제어로봇시스템학회학술대회</em>, 2023년 6월, 600–601쪽.'
+    - year: 2023
+      text: '김태현, 이중환, 장동준, 문준영, 오정현, "4족 보행 로봇의 흔들림 최소화를 위한 디딤율 조절," <em>제어로봇시스템학회학술대회</em>, 2023년 6월, 596–597쪽.'
+    - year: 2023
+      text: '이동현, 김진기, 장우현, 허정범, 오정현, "CycleSquareGAN: 장기간 로봇 자율주행을 위한 이미지 변환," <em>제어로봇시스템학회학술대회</em>, 2023년 6월, 520–521쪽.'
+    - year: 2023
+      text: '정지훈, 유동길, 정주상, 오정현, "역제곱 법칙 커널의 가우시안 프로세스 회귀를 이용한 2차원 방사선 지도 제작," <em>제어로봇시스템학회학술대회</em>, 2023년 6월, 283–284쪽.'
+    - year: 2023
+      text: '김찬혁, 오정현, "순회 외판원 문제 해결을 위한 혼합형 유전 알고리즘," <em>한국로봇종합학술대회</em>, 2023년 2월, 748–749쪽.'
+    - year: 2023
+      text: '정지훈, 유동길, 한창완, 전형준, 오정현, "반복 구조 환경을 위한 BRISK 특징 기반의 Visual SLAM," <em>한국로봇종합학술대회</em>, 2023년 2월, 591–592쪽.'
+    - year: 2022
+      text: '정지훈, 유동길, 한창완, 전형준, 박일우, 오정현, "가우시안 프로세스 회귀를 이용한 방사선 지도 제작," <em>호남제주그랜드합동학술대회</em>, 2022년 12월, 75–76쪽.'
+    - year: 2022
+      text: '전형준, 한창완, 유동길, 정지훈, 오정현, 박일우, "동적인 환경을 위한 LoopNet 기반의 Visual SLAM," <em>호남제주그랜드합동학술대회</em>, 2022년 12월, 66–67쪽.'
+    - year: 2022
+      text: '장재우, 최석원, 문석준, 김태겸, 오정현, "모듈 장착형 다용도 로봇 플랫폼," <em>제어로봇시스템학회학술대회</em>, 2022년 6월, 728–729쪽.'
+    - year: 2022
+      text: '나준희, 김현민, 김창범, 강두웅, 오정현, "딥러닝 기반 실종자 식별 지능형 CCTV," <em>제어로봇시스템학회학술대회</em>, 2022년 6월, 726–727쪽.'
+    - year: 2022
+      text: '유동길, 전형준, 한창완, 오정현, "2D lidar와 카메라 센서 퓨전을 통한 사람 인식 및 추적 기술," <em>제어로봇시스템학회학술대회</em>, 2022년 6월, 683–684쪽.'
+    - year: 2022
+      text: '전형준, 한창완, 유동길, 오정현, "기하학적 일관성을 이용한 RGB-D 카메라 기반의 동적물체 인식 방법," <em>한국로봇종합학술대회</em>, 2022년 5월, 262–263쪽.'
+    - year: 2022
+      text: '한창완, 전형준, 유동길, 오정현, "경계석 정보를 이용한 3D 라이다 센서 기반의 도로 검출 방법," <em>한국로봇종합학술대회</em>, 2022년 5월, 260–261쪽.'
+    - year: 2022
+      text: '유동길, 김동환, 김선우, 전형준, 한창완, 오정현, "센서 퓨전 기반의 마스크 착용 탐지 및 추적 로봇," <em>한국로봇종합학술대회</em>, 2022년 5월, 234–235쪽.'
+    - year: 2021
+      text: '전형준, 한창완, 유동길, 박희숙, 김철홍, 오정현, "WebRTC를 이용한 고속 주행 모바일 로봇 제어 방법," <em>대한전자공학회</em>, 2021년 11월, 598–601쪽.'
+    - year: 2021
+      text: '김찬혁, 오정현, "모바일 로봇의 효율적인 경로 계획을 위한 향상된 Q-러닝 알고리즘," <em>정보및제어학술대회</em>, 2021년 10월, 426–427쪽.'
+    - year: 2021
+      text: '최석원, 문석준, 오정현, "탐색 윈도우 기반의 멀티 로봇 충돌 방지 방법," <em>정보및제어학술대회</em>, 2021년 10월, 365–366쪽.'
+    - year: 2021
+      text: '문석준, 최석원, 오정현, "자율주행자동차를 위한 차선 인식을 통한 픽셀 기반 PID 제어," <em>정보및제어학술대회</em>, 2021년 10월, 363–364쪽.'
+    - year: 2021
+      text: '전형준, 한창완, 유동길, 이흥재, 오정현, "자율 주행 레이싱 로봇을 위한 보로노이 다이어그램 기반의 지역 경로 계획방법," <em>정보및제어학술대회</em>, 2021년 10월, 361–362쪽.'
+    - year: 2021
+      text: '전형준, 한창완, 오정현, "Voting 기법을 활용한 NetVLAD기반의 다시점 장소 검색 방법," <em>한국로봇종합학술대회</em>, 2021년 5월, 97–98쪽.'
+    - year: 2021
+      text: '한창완, 전형준, 오정현, "변화하는 환경에 강인한 시퀸스 기반의 멀티 로봇 랑데부 검출 방법," <em>한국로봇종합학술대회</em>, 2021년 5월, 95–96쪽.'
+    - year: 2020
+      text: '이동규, 김찬혁, 오정현, "동적 환경에서 이동 로봇의 감시 임무 수행을 위한 포텐셜 함수 기반 주행 계획," <em>한국로봇종합학술대회</em>, 2020년 8월, 527–528쪽.'
+    - year: 2020
+      text: '김찬혁, 이동규, 오정현, "애커만 모바일 로봇을 위한 회전 비용을 고려한 순회 판매원 문제의 해결," <em>한국로봇종합학술대회</em>, 2020년 8월, 515–516쪽.'
+    - year: 2019
+      text: '이흥재, 장성수, 유원근, 오정현, 송찬호, "딥러닝을 이용한 광역계통 진동감쇄 제어기의 연구," <em>대한전기학회</em>, 2019년 10월, 193–194쪽.'
+    - year: 2018
+      text: '오정현, 김한준, 이범희, "변화하는 환경에서의 장소 인식을 위한 Deep Auto-encoder 기반 이미지 생성 방법," <em>한국로봇종합학술대회</em>, 2018년 1월, 348–349쪽.'
+    - year: 2017
+      text: '김한준, 오정현, 이범희, "3차원 객체 모델링에서 주성분 분석을 이용한 관찰 위치 선정 및 로봇 주행 제어," <em>한국로봇종합학술대회</em>, 2017년 2월, 592–593쪽.'
+    - year: 2017
+      text: '오정현, 이범희, "Convolutional Auto-encoder를 이용한 시퀀스 기반의 장소 인식 방법," <em>한국로봇종합학술대회</em>, 2017년 2월, 580–581쪽.'
+    - year: 2016
+      text: '전재도, 오정현, 유원석, 이범희, "Fourier Descriptor를 활용한 소형 로봇의 물체 분류," <em>한국로봇종합학술대회</em>, 2016년 1월, 460–461쪽.'
+    - year: 2016
+      text: '어규호, 전재도, 오정현, 이범희, "장애물 벽을 이용한 다수 물체 수송 방법," <em>한국로봇종합학술대회</em>, 2016년 1월, 446–447쪽.'
+    - year: 2016
+      text: '김한준, 오정현, 유현우, 이범희, "동적 환경 내 Scene Flow를 이용한 움직이는 객체 탐지," <em>한국로봇종합학술대회</em>, 2016년 1월, 327–328쪽.'
+    - year: 2016
+      text: '오정현, 전재도, 유원석, 이범희, "소형 로봇의 저해상도 멀티 카메라를 이용한 물체 높이 추정 방법," <em>한국로봇종합학술대회</em>, 2016년 1월, 325–326쪽.'
+    - year: 2015
+      text: '이승환, 전재도, 유원석, 오정현, 이범희, "다개체 로봇 루프 클로징 이벤트를 이용한 새로운 협조적 SLAM 프레임워크," <em>한국로봇종합학술대회</em>, 2015년 5월, 247–250쪽.'
+    - year: 2015
+      text: '오정현, 어규호, 이범희, "동적 환경에서 Whole Image BRISK를 이용한 Loop closure 검출 방법," <em>한국로봇종합학술대회</em>, 2015년 5월, 81–84쪽.'
+    - year: 2014
+      text: '문지훈, 오정현, 이범희, "적외선 센서 기반 적응적 실내 위치 인식 시스템," <em>한국로봇종합학술대회</em>, 2014년 6월, 494–497쪽.'
+    - year: 2014
+      text: '오정현, 전재도, 이범희, "Generalized rule of succession을 이용한 객체 기반의 장소 인식 방법," <em>한국로봇종합학술대회</em>, 2014년 6월, 341–344쪽.'
+    - year: 2013
+      text: '이승환, 오정현, 조영조, 이범희, "강인한 협조적 SLAM을 위한 장소인식 및 루프 클로징 시스템," <em>정보및제어학술대회</em>, 2013년 10월, 167–168쪽.'
+    - year: 2013
+      text: '김두진, 이태석, 오정현, 이범희, "지능형 공간 내에서 카메라 변환 기반 Handover 탐지," <em>한국로봇종합학술대회</em>, 2013년 5월, 374–376쪽.'
+    - year: 2013
+      text: '오정현, 이승환, 김지웅, 김두진, 이범희, "적외선 센서를 이용한 모바일 로봇의 실내 위치 인식 시스템," <em>한국로봇종합학술대회</em>, 2013년 5월, 11–14쪽.'
+    - year: 2012
+      text: '어규호, 이공우, 오정현, 이범희, "신뢰도를 이용한 최적 다개체 로봇 시스템 설계," <em>한국로봇종합학술대회</em>, 2012년 6월, 355–358쪽.'
+
+- id: books
+  title: Books
+  items:
+    - year: 2023
+      text: '박광현, 오정현, "로봇으로 배우는 파이썬 인공지능," 콘셉트온, ISBN 979-11-979980-9-6, 2023년 12월.'
+    - year: 2021
+      text: '허돈, 송승호, 김진영, 김형석, 이기백, 오정현, 박병준, "핵심 기술로 알아보는 그린-디지털 뉴딜," 디자인21, ISBN 978-89-6131-075-8, 2021년 10월.'
+    - year: 2020
+      text: '윤지영, 김민규, 오영근, 오정현, "제4차 산업혁명 시대의 형사사법적 대응 및 발전방향(III): 가상현실(VR)과 3D 프린팅," 한국형사정책연구원, ISBN 979-11-89908-90-4, 2020년 12월.'
+    - year: 2019
+      text: '이흥재, 김진영, 김형석, 박병준, 허돈, 송승호, 이기백, 오정현, "에너지 클라우드 시스템," 경성문화사, ISBN 979-11-5698-276-0, 2019년 12월.'
