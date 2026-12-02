@@ -40,13 +40,7 @@ permalink: /people/professor/
           <div class="card-body">
             <h2 class="h5">Biography</h2>
             <p class="mb-0" style="text-align: justify;">
-              Dr. Junghyun Oh received his B.S., M.S., and Ph.D. degrees in Electrical Engineering from Seoul
-              National University, Seoul, Korea, in 2012, 2014, and 2018, respectively. From 2018 to 2019,
-              he served as a Staff Engineer at Samsung Research, Samsung Electronics Co., Ltd., Seoul,
-              Korea. He joined the School of Robotics at Kwangwoon University, Seoul, Korea, as an Assistant
-              Professor in 2019 and has been an Associate Professor since 2024. His research interests
-              include vision-language navigation, multi-robot applications, and artificial intelligence for
-              robotics.
+              Junghyun Oh is an associate professor in the School of Robotics at Kwangwoon University in Seoul, Korea. He received his B.S., M.S., and Ph.D. degrees in electrical engineering from Seoul National University in 2012, 2014, and 2018, respectively. From 2018 to 2019, he worked as a staff engineer at Samsung Research, Samsung Electronics Co., Ltd. He joined the faculty at Kwangwoon University in 2019. His research interests include vision-and-language navigation, multi-robot coordination, and learning-based approaches to robot perception and planning.
             </p>
           </div>
         </div>
