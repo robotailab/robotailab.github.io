@@ -12,6 +12,7 @@
 
 .pub-list > li::before {
   content: "[" counter(pub) "] ";
+  font-family: monospace;
   font-weight: 600;
   position: absolute;
   left: 0;
