@@ -22,6 +22,10 @@
   font-variant-numeric: tabular-nums;
 }
 
+.pub-list > li:nth-last-child(-n+9)::before {
+  text-align: center;
+}
+
 .prof-photo {
   height: 181px;
   width: auto;
