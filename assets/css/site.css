@@ -17,7 +17,8 @@
   left: 0;
   top: 0;
   width: 2.5rem;
-  text-align: right;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
 }
 
 .prof-photo {
