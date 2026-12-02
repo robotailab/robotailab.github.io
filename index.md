@@ -121,7 +121,7 @@ title: Home
             <p class="text-muted">We are recruiting motivated students passionate about robotics and AI.</p>
             <div class="fw-semibold small mb-1">Openings</div>
             <ul class="small mb-3">
-              <li>Graduate admissions for the Spring 2027 semester are now open for advanced research applicants.</li>
+              <li>Graduate applications for Spring 2027 are closed. We are now accepting applications for Fall 2027 from advanced research applicants.</li>
               <li>Undergraduate research positions are open year-round for hands-on robotics and AI experience.</li>
             </ul>
             <div class="small mb-3">Contact: jhyunoh (at) kw.ac.kr</div>
