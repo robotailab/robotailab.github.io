@@ -77,7 +77,7 @@ permalink: /people/professor/
               <li>Associate Editor, International Conference on Ubiquitous Robots (UR) 2024</li>
               <li>Organizing Committee, ICROS Annual Conference 2023</li>
               <li>Editorial Board, Institute of Control, Robotics and Systems (2022 - Present)</li>
-              <li>Elected Council Member, Institute of Control, Robotics and Systems (2025 - 2026)</li>
+              <li>Elected Council Member, Institute of Control, Robotics and Systems (2025 - 2028)</li>
               <li>Reviewer, IEEE Robotics and Automation Letters (RA-L)</li>
               <li>Reviewer, IEEE International Conference on Robotics and Automation (ICRA)</li>
               <li>Reviewer, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</li>
