@@ -1,5 +1,7 @@
 ---
-title: Research
+title: Robotics & AI Research
+description: RAIL studies social and vision-language navigation, physical AI, neural 3D reconstruction, autonomous exploration, SLAM, multi-robot systems and robotic construction.
+schema_type: CollectionPage
 permalink: /research/
 ---
 

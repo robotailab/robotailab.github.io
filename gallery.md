@@ -1,5 +1,7 @@
 ---
-title: Gallery
+title: Photo Gallery
+description: View photos from academic meetings and events attended by members of the Robotics & Artificial Intelligence Laboratory at Kwangwoon University.
+schema_type: ImageGallery
 permalink: /gallery/
 ---
 

@@ -1,0 +1,19 @@
+{%- assign canonical_url = page.url | strip_index | absolute_url -%}
+{%- assign description = page.description | default: site.description -%}
+{%- if page.url == '/' -%}
+  {%- assign page_title = site.title | append: ' (RAIL) | Kwangwoon University' -%}
+{%- else -%}
+  {%- assign page_title = page.title | append: ' · RAIL | Kwangwoon University' -%}
+{%- endif -%}
+<title>{{ page_title | escape }}</title>
+<meta name="description" content="{{ description | escape }}">
+<link rel="canonical" href="{{ canonical_url | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title | escape }} (RAIL)">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="{{ canonical_url | escape }}">
+<meta property="og:image" content="{{ '/assets/img/hero.jpg' | absolute_url | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+{% capture schema %}{% include structured-data.html %}{% endcapture -%}
+<script type="application/ld+json">{{ schema | replace: '<', '\u003c' }}</script>

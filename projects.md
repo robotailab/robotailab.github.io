@@ -1,5 +1,8 @@
 ---
-title: Projects
+title: Research Projects
+description: 광운대학교 로봇학부 오정현 교수 연구실(RAIL)의 진행 및 완료 과제입니다. 로봇 친화형 건축물, SLAM, 시각언어모델(VLM) 기반 내비게이션 등 주요 과제와 연구실의 역할을 소개합니다.
+lang: ko
+schema_type: CollectionPage
 permalink: /projects/
 ---
 

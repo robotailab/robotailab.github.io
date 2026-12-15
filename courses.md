@@ -1,5 +1,7 @@
 ---
 title: Courses
+description: Explore undergraduate and graduate courses at Kwangwoon University in robot navigation, probabilistic robotics, deep learning and autonomous driving.
+schema_type: CollectionPage
 permalink: /courses/
 ---
 

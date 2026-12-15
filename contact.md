@@ -1,5 +1,7 @@
 ---
-title: Contact
+title: Contact & Open Positions
+description: Find RAIL at Kwangwoon University in Seoul and learn how to apply for student, postdoctoral and visiting research positions.
+schema_type: ContactPage
 permalink: /contact/
 ---
 

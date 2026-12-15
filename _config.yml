@@ -1,10 +1,12 @@
-title: Robotics & A.I. Lab.
-email: lab@example.com
-description: English-only lab website template
+title: Robotics & Artificial Intelligence Laboratory
+description: Prof. Junghyun Oh leads RAIL at Kwangwoon University in Seoul, South Korea. We study robot navigation, SLAM, physical AI and 3D reconstruction.
+lang: en
 baseurl: ""
-url: ""
+url: "https://robotai.kw.ac.kr"
 markdown: kramdown
 permalink: pretty
+exclude:
+  - README.md
 
 collections:
   pages:

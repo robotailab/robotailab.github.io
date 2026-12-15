@@ -1,5 +1,7 @@
 ---
-title: Students
+title: Student Researchers
+description: Meet the graduate and undergraduate students at RAIL, Kwangwoon University, and learn about their individual robotics and AI research interests.
+schema_type: CollectionPage
 permalink: /people/students/
 ---
 

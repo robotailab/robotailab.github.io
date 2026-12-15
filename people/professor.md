@@ -1,5 +1,7 @@
 ---
-title: Professor
+title: Prof. Junghyun Oh
+description: Junghyun Oh is an associate professor in the School of Robotics at Kwangwoon University and leads RAIL's research on robot perception, planning and navigation.
+schema_type: ProfilePage
 permalink: /people/professor/
 ---
 

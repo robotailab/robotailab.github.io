@@ -1,5 +1,7 @@
 ---
-title: News
+title: Lab News
+description: News from RAIL at Kwangwoon University, including paper acceptances, conference activities and updates from the robotics research team.
+schema_type: CollectionPage
 permalink: /news/
 ---
 

@@ -1,5 +1,7 @@
 ---
-title: Equipment
+title: Robots, Sensors & Research Equipment
+description: Explore RAIL's research equipment at Kwangwoon University, including MARO and MIA robots developed in the lab, 3D LiDAR sensors and GPU systems.
+schema_type: CollectionPage
 permalink: /equipment/
 ---
 

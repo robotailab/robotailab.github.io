@@ -1,5 +1,7 @@
 ---
-title: People
+title: Lab Members
+description: Meet Prof. Junghyun Oh, current student researchers and alumni of the Robotics & Artificial Intelligence Laboratory at Kwangwoon University.
+schema_type: CollectionPage
 permalink: /people/
 ---
 

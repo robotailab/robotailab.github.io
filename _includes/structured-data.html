@@ -1,0 +1,101 @@
+{%- assign home = '/' | absolute_url -%}
+{%- assign lab_id = home | append: '#lab' -%}
+{%- assign website_id = home | append: '#website' -%}
+{%- assign professor_url = '/people/professor/' | absolute_url -%}
+{%- assign professor_id = professor_url | append: '#person' -%}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ResearchOrganization",
+      "@id": {{ lab_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "alternateName": ["RAIL", "Robotics & A.I. Lab."],
+      "url": {{ home | jsonify }},
+      "logo": {{ '/assets/img/logo.png' | absolute_url | jsonify }},
+      "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Kwangwoon University"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Seoul", "addressCountry": "KR"},
+      "knowsAbout": {{ site.data.research | map: 'title' | jsonify }},
+      "member": {"@id": {{ professor_id | jsonify }}},
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Research inquiries and applications",
+        "url": {{ '/contact/' | absolute_url | jsonify }}
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ professor_id | jsonify }},
+      "name": "Junghyun Oh",
+      "jobTitle": "Associate Professor",
+      "affiliation": {"@id": {{ lab_id | jsonify }}},
+      "url": {{ professor_url | jsonify }},
+      "sameAs": ["https://orcid.org/0000-0003-0502-7600", "https://scholar.google.com/citations?user=1eD-6UMAAAAJ"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ home | jsonify }},
+      "publisher": {"@id": {{ lab_id | jsonify }}}
+    },
+    {
+      "@type": {{ page.schema_type | default: 'WebPage' | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ description | jsonify }},
+      "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+      "isPartOf": {"@id": {{ website_id | jsonify }}},
+      {% case page.url %}
+      {% when '/' %}
+      "mainEntity": {"@id": {{ lab_id | jsonify }}}
+      {% when '/people/professor/' %}
+      "mainEntity": {"@id": {{ professor_id | jsonify }}}
+      {% when '/equipment/' %}
+      {% assign equipment = site.data.equipment %}
+      {% assign items = equipment.robots | concat: equipment.sensors | concat: equipment.other_equipment %}
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {% for item in items %}
+          {
+            "@type": "ListItem",
+            "position": {{ forloop.index }},
+            "item": {
+              "@type": "Product",
+              "name": {{ item.name | jsonify }},
+              "model": {{ item.model | jsonify }},
+              "image": {{ item.image | absolute_url | jsonify }}
+            }
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
+      }
+      {% when '/publications/' %}
+      "citation": [
+        {%- comment -%}Use the title in Author, "Title," Venue. Keep other formats as plain citations.{%- endcomment -%}
+        {%- assign separator = '' -%}
+        {%- for section in site.data.publications -%}
+          {%- assign work_type = 'ScholarlyArticle' -%}
+          {%- if section.id == 'books' %}{% assign work_type = 'Book' %}{% endif -%}
+          {%- for pub in section.items -%}
+            {{- separator -}}
+            {%- assign separator = ',' -%}
+            {%- assign citation = pub.text | strip_html -%}
+            {%- assign parts = citation | split: '"' -%}
+            {%- assign last_char = parts[1] | slice: -1 -%}
+            {%- if parts.size == 3 and last_char == ',' -%}
+              {%- assign title_length = parts[1] | size | minus: 1 -%}
+              {"@type": {{ work_type | jsonify }}, "name": {{ parts[1] | slice: 0, title_length | jsonify }}}
+            {%- else -%}
+              {{ citation | jsonify }}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endfor -%}
+      ]
+      {% else %}
+      "about": {"@id": {{ lab_id | jsonify }}}
+      {% endcase %}
+    }
+  ]
+}

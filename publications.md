@@ -1,5 +1,7 @@
 ---
 title: Publications
+description: Browse journal articles, conference papers and books by Junghyun Oh and RAIL researchers on robot navigation, computer vision, SLAM and AI.
+schema_type: CollectionPage
 permalink: /publications/
 ---
 

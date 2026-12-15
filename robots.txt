@@ -1,0 +1,11 @@
+---
+layout: none
+permalink: /robots.txt
+---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
