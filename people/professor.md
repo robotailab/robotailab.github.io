@@ -60,8 +60,8 @@ permalink: /people/professor/
           <div class="card-body">
             <h2 class="h5">Professional Experiences</h2>
             <ul class="mb-0">
-              <li>Visiting Scholar, Department of ECE, University of Illinois Urbana-Champaign (Dec. 2025 ~ Present)</li>
               <li>Associate Professor, School of Robotics, Kwangwoon University (Sep. 2024 ~ Present)</li>
+              <li>Visiting Scholar, Department of ECE, University of Illinois Urbana-Champaign (Dec. 2025 ~ Jan. 2027)</li>
               <li>Assistant Professor, School of Robotics, Kwangwoon University (Sep. 2019 ~ Aug. 2024)</li>
               <li>Staff Engineer, Samsung Research, Samsung Electronics (Mar. 2018 ~ Aug. 2019)</li>
             </ul>
