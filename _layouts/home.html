@@ -8,7 +8,7 @@ layout: default
         {{ content }}
         <div class="d-flex flex-wrap gap-3 mt-4">
           <a class="btn btn-outline-dark btn-lg" data-theme-btn="outline" href="{{ page.url | append: 'people/' | relative_url }}">{{ page.team }}</a>
-          <a class="btn btn-outline-dark btn-lg" data-theme-btn="outline" href="/research/">{{ page.research }}</a>
+          <a class="btn btn-outline-dark btn-lg" data-theme-btn="outline" href="{{ page.url | append: 'research/' | relative_url }}">{{ page.research }}</a>
         </div>
       </div>
       <div class="col-lg-5">

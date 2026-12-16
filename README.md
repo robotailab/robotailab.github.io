@@ -1,6 +1,6 @@
 # Robotics & A.I. Lab. (Jekyll + Bootstrap)
 
-Jekyll lab website using Bootstrap styling. Home and People are available in English and Korean.
+Jekyll lab website using Bootstrap styling. Home, People and Research are available in English and Korean.
 
 ## Korean pages
 
@@ -27,13 +27,17 @@ Edit `/_data/courses.yml` to update the Courses page. This file is the single so
 
 ## Research (YAML)
 
-Edit `/_data/research.yml` to update the Research page. This file is the single source of truth.
+- `_data/research.yml`: edit the English research topic and its `ko` translation together. The Korean card reuses the main image unless it has its own `ko.image`.
+- `_data/projects.yml`: list projects under `ongoing` or `completed`. Use `YYYY-MM` or `YYYY-MM-DD` for dates. Add `featured` to an ongoing project to show its goal and the lab's role above the table. Both languages share the official Korean project and agency names.
+- `_data/equipment.yml`: edit equipment in one place for both languages. Add `alt_ko` for Korean image descriptions.
 
 ## Pages
 
 - Home: `index.md`, `ko/index.md`
 - People: `people.md`, `people/`, `ko/people.md`, `ko/people/`
-- Research: `research.md`
+- Research: `research.md`, `ko/research.md`
+- Projects: `projects.md`, `ko/projects.md`
+- Equipment: `equipment.md`, `ko/equipment.md`
 - Publications: `publications.md`
 - Courses: `courses.md`
 - News: `news.md`
@@ -43,6 +47,8 @@ Edit `/_data/research.yml` to update the Research page. This file is the single 
 
 - People: `_data/people.yml`
 - Research: `_data/research.yml`
+- Projects: `_data/projects.yml`
+- Equipment: `_data/equipment.yml`
 - Publications: `_data/publications.yml`
 - Courses: `_data/courses.yml`
 - News: `_data/news.yml`

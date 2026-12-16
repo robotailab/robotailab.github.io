@@ -1,0 +1,53 @@
+---
+layout: default
+---
+<section class="research-section py-5">
+  <div class="container">
+    <h1>{{ page.heading }}</h1>
+    <p class="text-muted mb-4">{{ page.intro | escape }}</p>
+
+    <div class="row g-4">
+      {% for group in page.groups %}
+      {% assign group_key = group[0] %}
+      <div class="col-12">
+        <div class="card">
+          <div class="card-body">
+            <h2 class="h5 mb-3">{{ group[1] }}</h2>
+            <div class="row g-3">
+              {% for item in site.data.equipment[group_key] %}
+              <div class="col-sm-6 col-lg-3">
+                <div class="card h-100">
+                  <div class="card-body pb-2">
+                    <div class="d-flex flex-wrap align-items-center gap-2" lang="en">
+                      {% if item.maker %}
+                      <span class="badge text-bg-dark equipment-title-badge">{{ item.maker | escape }}</span>
+                      {% endif %}
+                      <span class="badge text-bg-dark equipment-title-badge">{{ item.model | default: item.name | escape }}</span>
+                      {% if item.year_label and item.year_label != "" %}
+                      <span class="badge text-bg-dark equipment-title-badge">{{ item.year_label }}</span>
+                      {% endif %}
+                    </div>
+                  </div>
+                  {% assign alt = item.alt %}
+                  {% if page.lang == 'ko' %}{% assign alt = item.alt_ko | default: item.alt %}{% endif %}
+                  <img class="card-img-top equipment-img" src="{{ item.image | relative_url }}" alt="{{ alt | escape }}">
+                  {% if item.tags.size > 0 %}
+                  <div class="card-body pt-2">
+                    <div class="d-flex flex-wrap gap-2 mt-2" lang="en">
+                      {% for tag in item.tags %}
+                      <span class="badge text-bg-secondary">{{ tag | escape }}</span>
+                      {% endfor %}
+                    </div>
+                  </div>
+                  {% endif %}
+                </div>
+              </div>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

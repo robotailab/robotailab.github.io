@@ -12,6 +12,7 @@ office: "Office: Room 510, Saebit Building, Kwangwoon University"
 phone_label: Phone
 email_label: Email
 research: Research
+research_url: /research/
 publications: Publications
 bio_heading: Biography
 bio: >-

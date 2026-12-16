@@ -8,6 +8,7 @@ robots:
     year_label: "2026"
     image: /assets/img/equipment/protobot.png
     alt: Microbots ProtoBot wheeled mobile robot
+    alt_ko: Microbots ProtoBot 바퀴형 이동 로봇
     tags:
       - Mobile
       - Wheeled
@@ -17,6 +18,7 @@ robots:
     year_label: "2024"
     image: /assets/img/equipment/scoutmini.png
     alt: AgileX Scout Mini
+    alt_ko: AgileX Scout Mini 바퀴형 이동 로봇
     tags:
       - Mobile
       - Wheeled
@@ -26,6 +28,7 @@ robots:
     year_label: "2023"
     image: /assets/img/equipment/telloedu.png
     alt: DJI Tello EDU
+    alt_ko: DJI Tello EDU 쿼드콥터 드론
     tags:
       - Aerial
       - Quadcopter
@@ -35,6 +38,7 @@ robots:
     year_label: "2023"
     image: /assets/img/equipment/pudubot.png
     alt: Pudu Robotics PuduBot
+    alt_ko: Pudu Robotics PuduBot 서비스 로봇
     tags:
       - Mobile
       - Service
@@ -44,6 +48,7 @@ robots:
     year_label: "2022"
     image: /assets/img/equipment/go1edu.png
     alt: Unitree Go1 EDU
+    alt_ko: Unitree Go1 EDU 사족보행 로봇
     tags:
       - Mobile
       - Quadruped
@@ -53,6 +58,7 @@ robots:
     year_label: "2021"
     image: /assets/img/equipment/maro.png
     alt: RAIL MARO
+    alt_ko: 연구실 자체 개발 이동 로봇 RAIL MARO
     tags:
       - Mobile
       - Wheeled
@@ -63,6 +69,7 @@ robots:
     year_label: "2021"
     image: /assets/img/equipment/mia.png
     alt: RAIL MIA
+    alt_ko: 연구실 자체 개발 이동 로봇 RAIL MIA
     tags:
       - Mobile
       - Wheeled
@@ -73,6 +80,7 @@ robots:
     year_label: "2020"
     image: /assets/img/equipment/jetracer.png
     alt: OpenSource JetRacer
+    alt_ko: OpenSource JetRacer 바퀴형 이동 로봇
     tags:
       - Mobile
       - Wheeled
@@ -82,6 +90,7 @@ robots:
     year_label: "2020"
     image: /assets/img/equipment/jetbot.png
     alt: OpenSource JetBot
+    alt_ko: OpenSource JetBot 바퀴형 이동 로봇
     tags:
       - Mobile
       - Wheeled
@@ -91,6 +100,7 @@ robots:
     year_label: "2019"
     image: /assets/img/equipment/turtlebot3burger.png
     alt: Robotis TurtleBot3 Burger
+    alt_ko: Robotis TurtleBot3 Burger 바퀴형 이동 로봇
     tags:
       - Mobile
       - Wheeled
@@ -104,6 +114,7 @@ sensors:
     year_label: "2026"
     image: /assets/img/equipment/lighthouselocalization.png
     alt: HTC VIVE SteamVR base station for Lighthouse localization
+    alt_ko: HTC VIVE Lighthouse Localization 위치 추적용 베이스 스테이션
     tags:
       - Localization
       - 3D Tracking
@@ -113,6 +124,7 @@ sensors:
     year_label: "2025"
     image: /assets/img/equipment/ust10lx.png
     alt: Hokuyo UST-10LX
+    alt_ko: Hokuyo UST-10LX 2차원 라이다
     tags:
       - 2D LiDAR
   - name: Livox Mid-360
@@ -121,6 +133,7 @@ sensors:
     year_label: "2024"
     image: /assets/img/equipment/mid360.png
     alt: Livox Mid-360
+    alt_ko: Livox Mid-360 3차원 라이다
     tags:
       - 3D LiDAR
   - name: StereoLabs ZED 2i
@@ -129,6 +142,7 @@ sensors:
     year_label: "2023"
     image: /assets/img/equipment/zed2i.png
     alt: StereoLabs ZED 2i
+    alt_ko: StereoLabs ZED 2i 스테레오 카메라
     tags:
       - Stereo Camera
       - IMU
@@ -138,6 +152,7 @@ sensors:
     year_label: "2021"
     image: /assets/img/equipment/d435i.png
     alt: Intel D435i
+    alt_ko: Intel D435i RGB-D 카메라
     tags:
       - RGB-D Camera
       - IMU
@@ -147,6 +162,7 @@ sensors:
     year_label: "2021"
     image: /assets/img/equipment/rplidara3.png
     alt: SLAMTEC RPLIDAR-A3
+    alt_ko: SLAMTEC RPLIDAR-A3 2차원 라이다
     tags:
       - 2D LiDAR
   - name: E2Box EBIMU-9DOFV5
@@ -155,6 +171,7 @@ sensors:
     year_label: "2021"
     image: /assets/img/equipment/ebimu9dofv5.png
     alt: E2Box EBIMU-9DOFV5
+    alt_ko: E2Box EBIMU-9DOFV5 관성 측정 장치
     tags:
       - IMU
   - name: Velodyne VLP-16
@@ -163,6 +180,7 @@ sensors:
     year_label: "2021"
     image: /assets/img/equipment/vlp16.png
     alt: Velodyne VLP-16
+    alt_ko: Velodyne VLP-16 3차원 라이다
     tags:
       - 3D LiDAR
   - name: Microsoft Azure Kinect DK
@@ -171,6 +189,7 @@ sensors:
     year_label: "2020"
     image: /assets/img/equipment/azurekinectdk.png
     alt: Microsoft Azure Kinect DK
+    alt_ko: Microsoft Azure Kinect DK RGB-D 카메라
     tags:
       - RGB-D Camera
       - IMU
@@ -181,6 +200,7 @@ sensors:
     year_label: "2020"
     image: /assets/img/equipment/rplidara2m8.png
     alt: SLAMTEC RPLIDAR-A2M8
+    alt_ko: SLAMTEC RPLIDAR-A2M8 2차원 라이다
     tags:
       - 2D LiDAR
 other_equipment:
@@ -190,6 +210,7 @@ other_equipment:
     year_label: "2023"
     image: /assets/img/equipment/jetsonorinnano.png
     alt: NVIDIA Jetson Orin Nano
+    alt_ko: NVIDIA Jetson Orin Nano 임베디드 컴퓨팅 보드
     tags:
       - Computing
       - Embedded
@@ -199,6 +220,7 @@ other_equipment:
     year_label: "2022"
     image: /assets/img/equipment/dgxa100.png
     alt: NVIDIA DGX-A100
+    alt_ko: NVIDIA DGX-A100 공용 멀티 GPU 시스템
     tags:
       - Computing
       - Multi-GPU
@@ -209,6 +231,7 @@ other_equipment:
     year_label: "2021"
     image: /assets/img/equipment/vivominivc66.png
     alt: Asus VivoMini VC66
+    alt_ko: Asus VivoMini VC66 미니 PC
     tags:
       - Computing
       - Mini PC
@@ -218,6 +241,7 @@ other_equipment:
     year_label: "2021"
     image: /assets/img/equipment/styleneoa31c.png
     alt: Cubicon Style NEO-A31C
+    alt_ko: Cubicon Style NEO-A31C 3D 프린터
     tags:
       - Fabrication
       - Prototyping

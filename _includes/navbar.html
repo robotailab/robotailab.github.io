@@ -40,11 +40,11 @@
           </ul>
         </li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="/research/" role="button" data-bs-toggle="dropdown" aria-expanded="false">{{ nav.research }}</a>
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">{{ nav.research }}</button>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="/research/">{{ nav.overview }}</a></li>
-            <li><a class="dropdown-item" href="/projects/">{{ nav.projects }}</a></li>
-            <li><a class="dropdown-item" href="/equipment/">{{ nav.equipment }}</a></li>
+            <li><a class="dropdown-item" href="{{ home_url | append: 'research/' | relative_url }}">{{ nav.overview }}</a></li>
+            <li><a class="dropdown-item" href="{{ home_url | append: 'projects/' | relative_url }}">{{ nav.projects }}</a></li>
+            <li><a class="dropdown-item" href="{{ home_url | append: 'equipment/' | relative_url }}">{{ nav.equipment }}</a></li>
           </ul>
         </li>
         <li class="nav-item"><a class="nav-link" href="/publications/">{{ nav.publications }}</a></li>

@@ -12,6 +12,7 @@ office: "연구실: 광운대학교 새빛관 510호"
 phone_label: 전화
 email_label: 이메일
 research: 연구 분야
+research_url: /ko/research/
 publications: 연구 논문
 bio_heading: 소개
 bio: |-

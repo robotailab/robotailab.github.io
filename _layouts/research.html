@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<section class="research-section py-5">
+  <div class="container">
+    <h1>{{ page.heading }}</h1>
+    <p class="text-muted mb-4">{{ page.intro | escape }}</p>
+
+    <div class="row g-4">
+      {% for item in site.data.research %}
+      {% assign topic = item[page.lang] | default: item %}
+      {% assign detail_id = "researchDetail" | append: forloop.index %}
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top research-img p-2" src="{{ topic.image | default: item.image | relative_url }}" alt="{{ topic.image_alt | escape }}">
+          <div class="card-body">
+            <h2 class="h5">
+              <button type="button" class="research-toggle stretched-link" data-bs-toggle="collapse" data-bs-target="#{{ detail_id }}" aria-expanded="false" aria-controls="{{ detail_id }}">{{ topic.title | escape }}</button>
+            </h2>
+            {% if page.lang == 'ko' and item.ko %}
+            <p class="text-muted small mb-2" lang="en">{{ item.title | escape }}</p>
+            {% endif %}
+            <p class="text-muted mb-2">{{ topic.summary | escape }}</p>
+            <div class="collapse" id="{{ detail_id }}">
+              <p class="small mb-0">{{ topic.details | escape }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

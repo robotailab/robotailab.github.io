@@ -63,7 +63,9 @@
 
 .home-hero:lang(ko),
 .home-hero:lang(ko) ~ section,
-.people:lang(ko) {
+.people:lang(ko),
+.research-section:lang(ko),
+.research-section [lang="ko"] {
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
@@ -187,11 +189,37 @@
   white-space: nowrap;
 }
 
-.project-date-cell,
-.project-title-cell,
-.project-org-cell {
-  font-size: 1rem;
-  line-height: 1.5;
+.project-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.6;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .project-list .project-date {
+    width: 18%;
+  }
+
+  .project-list .project-org-cell {
+    width: 30%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .project-list tbody tr {
+    display: grid;
+    gap: 0.25rem;
+    padding: 0.75rem 0;
+  }
+
+  .project-list td {
+    padding: 0;
+  }
+
+  .project-list .text-muted {
+    font-size: 0.875rem;
+  }
 }
 
 .project-badge,
@@ -226,8 +254,33 @@
   scroll-margin-top: 96px;
 }
 
-.research-intro {
-  white-space: nowrap;
+.research-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: start;
+}
+
+.research-toggle::before {
+  content: "";
+  order: 1;
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.25rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.research-toggle[aria-expanded="true"]::before {
+  transform: rotate(225deg);
 }
 
 .research-img {
@@ -272,10 +325,4 @@
 
 .photo-item img {
   display: block;
-}
-
-@media (max-width: 767.98px) {
-  .research-intro {
-    white-space: normal;
-  }
 }
