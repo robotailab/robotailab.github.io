@@ -32,7 +32,7 @@
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="{{ home_url | relative_url }}">{{ nav.home }}</a></li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="{{ people_url }}" role="button" data-bs-toggle="dropdown" aria-expanded="false">{{ nav.people }}</a>
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">{{ nav.people }}</button>
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="{{ people_url }}professor/">{{ nav.professor }}</a></li>
             <li><a class="dropdown-item" href="{{ people_url }}students/">{{ nav.students }}</a></li>
