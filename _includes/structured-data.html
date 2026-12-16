@@ -27,6 +27,7 @@
       "@type": "Person",
       "@id": {{ professor_id | jsonify }},
       "name": "Junghyun Oh",
+      "alternateName": "오정현",
       "jobTitle": "Associate Professor",
       "affiliation": {"@id": {{ lab_id | jsonify }}},
       "url": {{ professor_url | jsonify }},
@@ -46,8 +47,8 @@
       "description": {{ description | jsonify }},
       "inLanguage": {{ page.lang | default: site.lang | jsonify }},
       "isPartOf": {"@id": {{ website_id | jsonify }}},
-      {% case page.url %}
-      {% when '/', '/ko/' %}
+      {% case en_path %}
+      {% when '/' %}
       "mainEntity": {"@id": {{ lab_id | jsonify }}}
       {% when '/people/professor/' %}
       "mainEntity": {"@id": {{ professor_id | jsonify }}}

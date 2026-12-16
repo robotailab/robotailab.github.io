@@ -33,6 +33,17 @@
   display: block;
 }
 
+.student-photo {
+  width: min(120px, 42%);
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+}
+
+.people {
+  overflow-wrap: anywhere;
+}
+
 .hero-img {
   width: 100%;
   height: 100%;
@@ -51,7 +62,8 @@
 }
 
 .home-hero:lang(ko),
-.home-hero:lang(ko) ~ section {
+.home-hero:lang(ko) ~ section,
+.people:lang(ko) {
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
@@ -125,11 +137,11 @@
   filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.4));
 }
 
-.home-navbar .brand-short {
+.bilingual-navbar .brand-short {
   display: none;
 }
 
-.home-controls .btn {
+.language-controls .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -138,33 +150,33 @@
   padding: 0;
 }
 
-.home-controls img {
+.language-controls img {
   border-radius: 2px;
   box-shadow: 0 0 0 1px rgba(127, 127, 127, 0.25);
 }
 
 @media (max-width: 430px) {
-  .home-navbar .navbar-brand {
+  .bilingual-navbar .navbar-brand {
     font-size: min(4.35vw, 1.125rem);
     margin-right: 0;
   }
 
-  .home-navbar .navbar-brand-icon {
+  .bilingual-navbar .navbar-brand-icon {
     height: 26px;
   }
 
-  .home-navbar .navbar-toggler {
+  .bilingual-navbar .navbar-toggler {
     padding: 0.25rem 0.5rem;
     font-size: 1rem;
   }
 }
 
 @media (max-width: 359px) {
-  .home-navbar .brand-full {
+  .bilingual-navbar .brand-full {
     display: none;
   }
 
-  .home-navbar .brand-short {
+  .bilingual-navbar .brand-short {
     display: inline;
     font-size: 1.125rem;
   }

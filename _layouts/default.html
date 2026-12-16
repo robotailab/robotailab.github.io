@@ -1,3 +1,13 @@
+{%- assign en_path = page.url | replace_first: '/ko/', '/' -%}
+{%- assign ko_path = '/ko' | append: en_path -%}
+{%- if page.url == ko_path -%}
+  {%- assign alternate_path = en_path -%}
+  {%- assign home_url = '/ko/' -%}
+{%- else -%}
+  {%- assign alternate_path = ko_path -%}
+  {%- assign home_url = '/' -%}
+{%- endif -%}
+{%- assign translation = site.html_pages | where: 'url', alternate_path | first -%}
 <!doctype html>
 <html lang="{{ page.lang | default: site.lang | escape }}">
   <head>

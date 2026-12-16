@@ -1,0 +1,55 @@
+---
+layout: default
+---
+<section class="people py-5">
+  <div class="container">
+    <h1 class="mb-4">{{ page.heading }}</h1>
+    {% assign students = site.data.people | where: "category", "students" %}
+    {% assign name_key = 'name_' | append: page.lang %}
+    {% assign role_key = 'role_' | append: page.lang %}
+    {% assign dept_key = 'dept_' | append: page.lang %}
+
+    {% for group in page.groups %}
+    {% assign members = students | where: "level", group.level %}
+    {% if group.section %}
+      {% assign members = members | where: "section", group.section %}
+    {% endif %}
+    <h2 class="h5 mb-3">{{ group.heading }}</h2>
+    <div class="row g-4{% unless forloop.last %} mb-4{% endunless %}">
+      {% for person in members %}
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <div class="d-flex align-items-start gap-3 {% if person.image %}mb-3{% else %}mb-2{% endif %}">
+              {% if person.image %}
+              <img class="student-photo" src="{{ person.image | relative_url }}" alt="" width="120" height="160">
+              {% endif %}
+              <div>
+                <h3 class="h5 mb-0">{{ person[name_key] | default: person.name_en | escape }}</h3>
+                {% if person.level == 'graduate' %}
+                <div class="text-muted small">{{ person[role_key] | default: person.role_en | escape }}</div>
+                {% endif %}
+              </div>
+            </div>
+            {% if person.focus_en and person.focus_en != empty %}
+            <p class="mt-2 mb-2" lang="en">{{ person.focus_en | escape }}</p>
+            {% endif %}
+            {% if person.dept_en %}
+            <div class="text-muted small mb-2">{{ person[dept_key] | default: person.dept_en | escape }}</div>
+            {% endif %}
+            {% if person.period %}
+            <div class="small mb-3">{% if page.lang == 'ko' and person.period_ko %}{{ person.period_ko }}{% else %}{{ person.period }}{% endif %}</div>
+            {% endif %}
+            {% if person.email %}
+            <div class="small text-muted">{{ page.email_label }}: {{ person.email | escape }}</div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      {% else %}
+      <div class="col-12"><div class="alert alert-secondary">{{ group.empty }}</div></div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>

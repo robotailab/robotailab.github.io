@@ -1,6 +1,14 @@
 # Robotics & A.I. Lab. (Jekyll + Bootstrap)
 
-English-only lab website template using default Bootstrap styling.
+Jekyll lab website using Bootstrap styling. Home and People are available in English and Korean.
+
+## Korean pages
+
+The Korean version of a page uses the same path under `/ko/`, with `lang: ko`.
+When both pages exist, the navigation and search metadata link them automatically.
+The student and alumni pages share `_data/people.yml`. Use `name_ko`, `role_ko`,
+`dept_ko` and `period_ko` for Korean text. Missing translations fall back to the
+original text. Research keywords and thesis titles use `focus_en` in both languages.
 
 ## Local Preview
 
@@ -23,8 +31,8 @@ Edit `/_data/research.yml` to update the Research page. This file is the single 
 
 ## Pages
 
-- Home: `index.md`
-- People: `people.md`
+- Home: `index.md`, `ko/index.md`
+- People: `people.md`, `people/`, `ko/people.md`, `ko/people/`
 - Research: `research.md`
 - Publications: `publications.md`
 - Courses: `courses.md`

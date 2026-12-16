@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<section class="people py-5">
+  <div class="container">
+    <h1 class="mb-4">{{ page.title }}</h1>
+    {% assign alumni = site.data.people | where: "category", "alumni" %}
+    {% assign name_key = 'name_' | append: page.lang %}
+    {% assign role_key = 'role_' | append: page.lang %}
+    <div class="row g-4">
+      {% for person in alumni %}
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="h5 mb-0">{{ person[name_key] | default: person.name_en | escape }}</h2>
+            <div class="text-muted small">{{ person[role_key] | default: person.role_en | escape }}</div>
+            <p class="mt-2 mb-0" lang="en">{{ person.focus_en | escape }}</p>
+          </div>
+        </div>
+      </div>
+      {% else %}
+      <div class="col-12"><div class="alert alert-secondary">{{ page.empty }}</div></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

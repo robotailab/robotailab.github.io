@@ -6,6 +6,7 @@
 
 - name_en: I Made Putra Arya Winata
   role_en: Integrated MS-PhD Student
+  role_ko: 석박사통합과정
   focus_en: "Social Navigation, Vision-language Navigation"
   email: aryaw2001 (at) gmail.com
   image: /assets/people/24s_winata_arya.jpg
@@ -14,7 +15,9 @@
   section: main
 
 - name_en: Yuri Song
+  name_ko: 송유리
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: "Hazard Awareness & Rescue Robotics"
   email: thddbfl20217 (at) gmail.com
   image: /assets/people/25s_song_yuri.png
@@ -24,6 +27,7 @@
 
 - name_en: Ida Bagus Dwiweka Naratama
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: "Object Navigation, Vision-language Navigation"
   email: dwiwekan (at) gmail.com
   image: /assets/people/25s_naratama_ida.jpg
@@ -32,7 +36,9 @@
   section: main
 
 - name_en: Sangcheol Oh
+  name_ko: 오상철
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: "Hazard Awareness & Rescue Robotics"
   email: sangcheol2580 (at) daum.net
   image: /assets/people/25f_oh_sangcheol.jpg
@@ -41,7 +47,9 @@
   section: main
 
 - name_en: Yeonjin Kim
+  name_ko: 김연진
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: "Robot Navigation"
   email: rladuswls0309 (at) naver.com
   image: /assets/people/26s_kim_yeonjin.jpg
@@ -51,6 +59,7 @@
 
 - name_en: Anwari Anggra
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: "Robot Navigation"
   email: anggra2625 (at) gmail.com
   image: /assets/people/26s_anggra_anwari.jpg
@@ -59,167 +68,216 @@
   section: main
 
 - name_en: Sangmin Han
+  name_ko: 한상민
   role_en: PhD Student
+  role_ko: 박사과정
   focus_en: ""
   dept_en: Department of Defense Acquisition
+  dept_ko: 방위사업학과
   category: students
   level: graduate
   section: affiliated
 
 - name_en: Seongho Pak
   role_en: MS Candidate
+  role_ko: 석사학위 후보자
   focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
+  dept_ko: 방산AI로봇융합학과
   category: students
   level: graduate
   section: affiliated
 
 - name_en: Igyeol Jo
   role_en: MS Candidate
+  role_ko: 석사학위 후보자
   focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
+  dept_ko: 방산AI로봇융합학과
   category: students
   level: graduate
   section: affiliated
 
 - name_en: Jeongbong Lee
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: ""
   dept_en: Department of Robotics
+  dept_ko: 로봇학과
   category: students
   level: graduate
   section: affiliated
 
 - name_en: Gyeongtae Shin
   role_en: PhD Student
+  role_ko: 박사과정
   focus_en: ""
   dept_en: Department of Defense AI & Robot Convergence
+  dept_ko: 국방AI로봇융합학과
   category: students
   level: graduate
   section: affiliated
 
 - name_en: Gyeongyul Min
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: ""
   dept_en: Department of Defense AI & Robot Convergence
+  dept_ko: 국방AI로봇융합학과
   category: students
   level: graduate
   section: affiliated
 
 - name_en: Gwangsun Jang
   role_en: MS Student
+  role_ko: 석사과정
   focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
+  dept_ko: 방산AI로봇융합학과
   category: students
   level: graduate
   section: affiliated
 
 - name_en: 이성민
   role_en: Undergraduate Researcher
-  focus_en: School of Robotics, Kwangwoon University
+  dept_en: School of Robotics, Kwangwoon University
+  dept_ko: 광운대학교 로봇학부
   category: students
   level: undergraduate
   period: Dec 2025 – Present
+  period_ko: 2025년 12월 – 현재
 
 - name_en: 안병규
   role_en: Undergraduate Researcher
-  focus_en: School of Robotics, Kwangwoon University
+  dept_en: School of Robotics, Kwangwoon University
+  dept_ko: 광운대학교 로봇학부
   category: students
   level: undergraduate
   period: Apr 2026 – Present
+  period_ko: 2026년 4월 – 현재
 
 - name_en: 박경수
   role_en: Undergraduate Researcher
-  focus_en: School of Robotics, Kwangwoon University
+  dept_en: School of Robotics, Kwangwoon University
+  dept_ko: 광운대학교 로봇학부
   category: students
   level: undergraduate
   period: July 2026 – Present
+  period_ko: 2026년 7월 – 현재
 
 - name_en: 윤동건
   role_en: Undergraduate Researcher
-  focus_en: School of Robotics, Kwangwoon University
+  dept_en: School of Robotics, Kwangwoon University
+  dept_ko: 광운대학교 로봇학부
   category: students
   level: undergraduate
   period: July 2026 – Present
+  period_ko: 2026년 7월 – 현재
 
 - name_en: 정시호
   role_en: Undergraduate Researcher
-  focus_en: School of Robotics, Kwangwoon University
+  dept_en: School of Robotics, Kwangwoon University
+  dept_ko: 광운대학교 로봇학부
   category: students
   level: undergraduate
   period: July 2026 – Present
+  period_ko: 2026년 7월 – 현재
 
 - name_en: 정예찬
   role_en: Undergraduate Researcher
-  focus_en: School of Robotics, Kwangwoon University
+  dept_en: School of Robotics, Kwangwoon University
+  dept_ko: 광운대학교 로봇학부
   category: students
   level: undergraduate
   period: July 2026 – Present
+  period_ko: 2026년 7월 – 현재
 
 - name_en: 주성민
   role_en: Undergraduate Researcher
-  focus_en: School of Robotics, Kwangwoon University
+  dept_en: School of Robotics, Kwangwoon University
+  dept_ko: 광운대학교 로봇학부
   category: students
   level: undergraduate
   period: July 2026 – Present
+  period_ko: 2026년 7월 – 현재
 
 - name_en: 한이광
   role_en: Undergraduate Researcher
-  focus_en: Department of Electronic and Communications Engineering, Kwangwoon University
+  dept_en: Department of Electronic and Communications Engineering, Kwangwoon University
+  dept_ko: 광운대학교 전자통신공학과
   category: students
   level: undergraduate
   period: July 2026 – Present
+  period_ko: 2026년 7월 – 현재
 
 - name_en: Beomsu Cho
+  name_ko: 조범수
   role_en: MS (Feb 2026)
+  role_ko: 석사 졸업 (2026년 2월)
   focus_en: Environment-Adaptive Exploration Leveraging Trajectory Acquired Information for Active Reconstruction
   email: alumni@example.com
   category: alumni
-  
+
 - name_en: Donghyun Lee
+  name_ko: 이동현
   role_en: MS (Aug 2025)
+  role_ko: 석사 졸업 (2025년 8월)
   focus_en: Adaptive Keyframe Generation Method for Improving Visual Odometry in High Speed Motion
   email: alumni@example.com
   category: alumni
 
 - name_en: Jinhoon Wang
+  name_ko: 왕진훈
   role_en: MS (Aug 2025)
+  role_ko: 석사 졸업 (2025년 8월)
   focus_en: 3D Gaussian Splatting Method for Thermal image based Novel-view Synthesis
   email: alumni@example.com
   category: alumni
 
 - name_en: Woonghee Lee
+  name_ko: 이웅희
   role_en: MS (Aug 2025)
+  role_ko: 석사 졸업 (2025년 8월)
   focus_en: Target Prioritization and Cost Map-Aware Planning for Multi Object Navigation
   email: alumni@example.com
   category: alumni
 
 - name_en: Jusang Jeong
+  name_ko: 정주상
   role_en: MS (Feb 2025)
+  role_ko: 석사 졸업 (2025년 2월)
   focus_en: Event-based Gaussian Splatting for 3D Reconstruction
   email: alumni@example.com
   category: alumni
 
 - name_en: Jihoon Jung
+  name_ko: 정지훈
   role_en: MS (Feb 2025)
+  role_ko: 석사 졸업 (2025년 2월)
   focus_en: 3D Radiation Mapping using Gaussian Process Regression with Intensity Projection
   email: alumni@example.com
   category: alumni
 
 - name_en: Donggil You
+  name_ko: 유동길
   role_en: MS (Feb 2024)
+  role_ko: 석사 졸업 (2024년 2월)
   focus_en: Enhancing Low-light Images for Monocular Visual Odometry in Various Lighting Conditions
   email: alumni@example.com
   category: alumni
 
 - name_en: Hyeongjun Jeon
+  name_ko: 전형준
   role_en: MS (Feb 2023)
+  role_ko: 석사 졸업 (2023년 2월)
   focus_en: RGB-D Visual SLAM Using Static Parts Toward Dynamic Environments
   email: alumni@example.com
   category: alumni
 
 - name_en: Changwan Han
+  name_ko: 한창완
   role_en: MS (Feb 2023)
+  role_ko: 석사 졸업 (2023년 2월)
   focus_en: Moving Object Removal and Point Cloud Inpainting for 3D LiDAR SLAM in Dynamic Environments
   email: alumni@example.com
   category: alumni
