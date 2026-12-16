@@ -6,6 +6,7 @@ url: "https://robotai.kw.ac.kr"
 markdown: kramdown
 permalink: pretty
 exclude:
+  - AGENTS.md
   - README.md
 
 collections:
