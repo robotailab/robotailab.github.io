@@ -6,7 +6,7 @@
 
 - name_en: I Made Putra Arya Winata
   role_en: Integrated MS-PhD Student
-  role_ko: 석박사통합과정
+  role_ko: 석박통합과정
   focus_en: "Social Navigation, Vision-language Navigation"
   email: aryaw2001 (at) gmail.com
   image: /assets/people/24s_winata_arya.jpg
@@ -79,8 +79,8 @@
   section: affiliated
 
 - name_en: Seongho Pak
-  role_en: MS Candidate
-  role_ko: 석사학위 후보자
+  role_en: MS Student
+  role_ko: 석사과정
   focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
   dept_ko: 방산AI로봇융합학과
@@ -89,8 +89,8 @@
   section: affiliated
 
 - name_en: Igyeol Jo
-  role_en: MS Candidate
-  role_ko: 석사학위 후보자
+  role_en: MS Student
+  role_ko: 석사과정
   focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
   dept_ko: 방산AI로봇융합학과

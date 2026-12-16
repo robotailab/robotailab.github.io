@@ -6,7 +6,7 @@ description: 광운대학교 로보틱스 및 인공지능 연구실(RAIL)을 �
 schema_type: CollectionPage
 permalink: /ko/people/
 heading: 연구실 구성원
-intro: 광운대학교 로보틱스 및 인공지능 연구실(RAIL)의 지도교수와 학생, 졸업생을 소개합니다.
+intro: 광운대학교 로보틱스 및 인공지능 연구실(RAIL)의 지도교수와 재학생, 졸업생을 소개합니다.
 groups:
   - path: professor
     title: 지도교수

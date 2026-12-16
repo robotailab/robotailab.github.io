@@ -37,7 +37,7 @@ layout: default
         <div class="card mb-4">
           <div class="card-body">
             <h2 class="h5">{{ page.bio_heading }}</h2>
-            <p class="mb-0">{{ page.bio | escape }}</p>
+            <p class="mb-0">{{ page.bio | escape | newline_to_br }}</p>
           </div>
         </div>
 
