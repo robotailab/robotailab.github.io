@@ -8,7 +8,10 @@ title: Home
       <div class="col-lg-7">
         <span class="badge text-bg-secondary fs-5">Kwangwoon University</span>
         <h1 class="display-4 mt-3">Robotics &amp; A.I. Lab.</h1>
-        <p class="lead text-muted">The Robotics &amp; Artificial Intelligence Laboratory (RAIL) at Kwangwoon University, Seoul, South Korea, is led by Prof. Junghyun Oh. Our research focuses on Physical AI, Vision-Language Navigation, Social Navigation, SLAM, 3D Reconstruction, and Multi-Robot Systems.</p>
+        <p class="lead text-muted">
+          The Robotics &amp; Artificial Intelligence Laboratory (RAIL) at Kwangwoon University, Seoul, South Korea, is led by Prof. Junghyun Oh.<br>
+          Our research focuses on Physical AI, Vision-Language Navigation, Social Navigation, SLAM, 3D Reconstruction, and Multi-Robot Systems.
+        </p>
         <div class="d-flex flex-wrap gap-3 mt-4">
           <a class="btn btn-outline-dark btn-lg" data-theme-btn="outline" href="/people/">Meet the Team</a>
           <a class="btn btn-outline-dark btn-lg" data-theme-btn="outline" href="/research/">Research</a>
