@@ -1,10 +1,9 @@
-{% assign nav = site.data.navigation.en %}
+{% assign nav = site.data.navigation %}
 {% assign home_url = '/' %}
 {% if page.layout == 'home' %}
-  {% assign nav = site.data.navigation[page.lang] %}
   {% assign home_url = page.url %}
 {% endif %}
-<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom{% if page.layout == 'home' %} home-navbar{% endif %}">
+<nav lang="en" class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom{% if page.layout == 'home' %} home-navbar{% endif %}">
   <div class="container">
     <a class="navbar-brand fw-semibold d-inline-flex align-items-center gap-2" href="{{ home_url | relative_url }}">
       <img class="navbar-brand-icon" src="/assets/img/logo.png" alt="">

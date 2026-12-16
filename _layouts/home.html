@@ -28,16 +28,15 @@ layout: default
     </div>
     <div class="row g-4">
       {% for work in site.data.highlights %}
-      {% assign highlight = work[page.lang] %}
       <div class="col-lg-4">
         <div class="card h-100">
           <div class="card-body">
             <span class="badge text-bg-dark mb-2">{{ page.featured }}</span>
-            <img class="img-fluid rounded mb-3 highlight-img{% if work.contain %} object-fit-contain{% endif %}" src="{{ work.image }}" alt="{{ highlight.alt | escape }}">
+            <img class="img-fluid rounded mb-3 highlight-img{% if work.contain %} object-fit-contain{% endif %}" src="{{ work.image }}" alt="{{ work.alt[page.lang] | escape }}">
             <h2 class="h5" lang="en">{{ work.title | escape }}</h2>
             <p class="text-muted" lang="en">{{ work.summary | escape }}</p>
-            <div class="d-flex flex-wrap gap-2 mb-3">
-              {% for tag in highlight.tags %}
+            <div class="d-flex flex-wrap gap-2 mb-3" lang="en">
+              {% for tag in work.tags %}
               <span class="badge text-bg-secondary">{{ tag | escape }}</span>
               {% endfor %}
             </div>
