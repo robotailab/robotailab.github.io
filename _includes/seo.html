@@ -2,12 +2,19 @@
 {%- assign description = page.description | default: site.description -%}
 {%- if page.url == '/' -%}
   {%- assign page_title = site.title | append: ' (RAIL) | Kwangwoon University' -%}
+{%- elsif page.layout == 'home' -%}
+  {%- assign page_title = page.title -%}
 {%- else -%}
   {%- assign page_title = page.title | append: ' · RAIL | Kwangwoon University' -%}
 {%- endif -%}
 <title>{{ page_title | escape }}</title>
 <meta name="description" content="{{ description | escape }}">
 <link rel="canonical" href="{{ canonical_url | escape }}">
+{% if page.layout == 'home' %}
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url | escape }}">
+<link rel="alternate" hreflang="ko" href="{{ '/ko/' | absolute_url | escape }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url | escape }}">
+{% endif %}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title | escape }} (RAIL)">
 <meta property="og:title" content="{{ page_title | escape }}">

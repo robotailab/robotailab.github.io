@@ -1,0 +1,31 @@
+- image: /assets/img/ij30.png
+  contain: true
+  title: Noise-aware event-based image reconstruction using 3D Gaussian splatting under degraded imaging conditions
+  summary: We study noise-aware image reconstruction from event data using 3D Gaussian splatting under degraded imaging conditions.
+  en:
+    alt: Color images, event data, and grayscale reconstructions of a loader, chair, and potted plant
+    tags: [Event-Based Vision, 3D Gaussian Splatting]
+  ko:
+    alt: 로더, 의자, 화분의 컬러 영상과 이벤트 데이터, 복원한 흑백 영상 비교
+    tags: [이벤트 기반 비전, 3D 가우시안 스플래팅]
+
+- image: /assets/img/ij29.png
+  contain: true
+  title: Priority-aware human-in-the-loop replanning for instruction-conditioned object retrieval in dynamic fire environments
+  summary: We propose PA-HITL, a replanning framework that asks users to approve retrieval order changes when predicted fire risk conflicts with their instructions, preserving user priorities while improving safety.
+  en:
+    alt: PA-HITL object retrieval timeline showing user acceptance and rejection of replanning suggestions as fire risk changes
+    tags: [Human-in-the-Loop, Disaster Robotics]
+  ko:
+    alt: 화재 위험이 변할 때 사용자가 PA-HITL의 물체 회수 순서 변경 제안을 수락하거나 거절하는 과정
+    tags: [인간 참여형 의사결정, 재난 로봇]
+
+- image: /assets/img/ij28.png
+  title: Uncertainty-calibrated Hamilton-Jacobi value learning for safe crowd navigation
+  summary: We combine pedestrian prediction, learned Hamilton-Jacobi reachability, and conformal uncertainty calibration within MPC to enable efficient and reliable navigation in dense and out-of-distribution crowds.
+  en:
+    alt: Prediction-conditioned reachability framework for safe crowd navigation
+    tags: [Safe Navigation, HJ Reachability]
+  ko:
+    alt: 보행자의 움직임을 예측하고 도달 가능성을 분석해 군중 속에서 안전한 경로를 찾는 과정
+    tags: [안전한 자율주행, HJ 도달 가능성]

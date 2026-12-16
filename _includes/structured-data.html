@@ -47,7 +47,7 @@
       "inLanguage": {{ page.lang | default: site.lang | jsonify }},
       "isPartOf": {"@id": {{ website_id | jsonify }}},
       {% case page.url %}
-      {% when '/' %}
+      {% when '/', '/ko/' %}
       "mainEntity": {"@id": {{ lab_id | jsonify }}}
       {% when '/people/professor/' %}
       "mainEntity": {"@id": {{ professor_id | jsonify }}}

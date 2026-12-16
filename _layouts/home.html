@@ -1,0 +1,110 @@
+---
+layout: default
+---
+<section class="home-hero py-5 border-bottom">
+  <div class="container">
+    <div class="row align-items-stretch gy-4">
+      <div class="col-lg-7">
+        {{ content }}
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-outline-dark btn-lg" data-theme-btn="outline" href="/people/">{{ page.team }}</a>
+          <a class="btn btn-outline-dark btn-lg" data-theme-btn="outline" href="/research/">{{ page.research }}</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="h-100">
+          <img class="hero-img rounded" src="/assets/img/hero.jpg" alt="{{ page.hero_alt | escape }}">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-4 border-bottom">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between mb-3">
+      <h2 class="h4 mb-0">{{ page.highlights }}</h2>
+      <a class="btn btn-outline-secondary btn-sm" href="/publications/">{{ page.publications }}</a>
+    </div>
+    <div class="row g-4">
+      {% for work in site.data.highlights %}
+      {% assign highlight = work[page.lang] %}
+      <div class="col-lg-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <span class="badge text-bg-dark mb-2">{{ page.featured }}</span>
+            <img class="img-fluid rounded mb-3 highlight-img{% if work.contain %} object-fit-contain{% endif %}" src="{{ work.image }}" alt="{{ highlight.alt | escape }}">
+            <h2 class="h5" lang="en">{{ work.title | escape }}</h2>
+            <p class="text-muted" lang="en">{{ work.summary | escape }}</p>
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              {% for tag in highlight.tags %}
+              <span class="badge text-bg-secondary">{{ tag | escape }}</span>
+              {% endfor %}
+            </div>
+            <a class="btn btn-outline-dark btn-sm" data-theme-btn="outline" href="/publications/">{{ page.read_more }}</a>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-8">
+        <div class="card h-100">
+          <div class="card-body">
+            <h3>{{ page.news }}</h3>
+            <ul class="list-unstyled mb-3">
+              {% for item in site.data.news limit:5 %}
+              <li class="d-flex align-items-start flex-wrap gap-3 py-2 border-bottom">
+                <span class="badge text-bg-secondary news-date-badge">{{ item.date | date: page.news_date }}</span>
+                {% if page.lang == 'ko' and item.title_ko %}
+                <div class="flex-grow-1">{{ item.title_ko }}</div>
+                {% else %}
+                <div class="flex-grow-1" lang="en">{{ item.title }}</div>
+                {% endif %}
+                {% if item.photo_link %}
+                <a class="news-link" href="{{ item.photo_link }}" aria-label="{{ page.photo_label }}">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h3l2-2h6l2 2h3v12H4z"></path>
+                    <circle cx="12" cy="13" r="3.5"></circle>
+                  </svg>
+                </a>
+                {% endif %}
+                {% if item.link %}
+                <a class="news-link" href="{{ item.link }}" aria-label="{{ page.link_label }}">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M10 13a5 5 0 0 0 7.07 0l3.54-3.54a5 5 0 0 0-7.07-7.07L12 3"></path>
+                    <path d="M14 11a5 5 0 0 0-7.07 0L3.39 14.54a5 5 0 0 0 7.07 7.07L12 21"></path>
+                  </svg>
+                </a>
+                {% endif %}
+              </li>
+              {% endfor %}
+            </ul>
+            <a class="btn btn-outline-dark" data-theme-btn="outline" href="/news/">{{ page.more_news }}</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h3>{{ page.positions }}</h3>
+            <p class="text-muted">{{ page.invitation }}</p>
+            <div class="fw-semibold small mb-1">{{ page.openings }}</div>
+            <ul class="small mb-3">
+              {% for opening in page.vacancies %}
+              <li>{{ opening }}</li>
+              {% endfor %}
+            </ul>
+            <div class="small mb-3">{{ page.contact }}: jhyunoh (at) kw.ac.kr</div>
+            <a class="btn btn-outline-dark" data-theme-btn="outline" href="/contact/">{{ page.contact_button }}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

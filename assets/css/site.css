@@ -40,6 +40,28 @@
   display: block;
 }
 
+.home-hero:lang(ko) h1 {
+  font-size: min(7vw, 2.4rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.home-hero:lang(ko) .lead {
+  font-weight: 400;
+}
+
+.home-hero:lang(ko),
+.home-hero:lang(ko) ~ section {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 992px) {
+  .home-hero:lang(ko) h1 {
+    font-size: min(3.9vw, 3.5rem);
+  }
+}
+
 .highlight-img {
   width: 100%;
   height: 360px;
@@ -101,6 +123,51 @@
 
 [data-bs-theme="dark"] .navbar-brand-icon {
   filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.4));
+}
+
+.home-navbar .brand-short {
+  display: none;
+}
+
+.home-controls .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.375rem;
+  height: 2rem;
+  padding: 0;
+}
+
+.home-controls img {
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(127, 127, 127, 0.25);
+}
+
+@media (max-width: 430px) {
+  .home-navbar .navbar-brand {
+    font-size: min(4.35vw, 1.125rem);
+    margin-right: 0;
+  }
+
+  .home-navbar .navbar-brand-icon {
+    height: 26px;
+  }
+
+  .home-navbar .navbar-toggler {
+    padding: 0.25rem 0.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .home-navbar .brand-full {
+    display: none;
+  }
+
+  .home-navbar .brand-short {
+    display: inline;
+    font-size: 1.125rem;
+  }
 }
 
 .project-date {

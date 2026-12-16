@@ -1,0 +1,32 @@
+en:
+  home: Home
+  people: People
+  professor: Professor
+  students: Students
+  alumni: Alumni
+  research: Research
+  overview: Research Overview
+  projects: Projects
+  equipment: Equipment
+  publications: Publications
+  courses: Courses
+  news: News
+  contact: Contact
+  toggle_menu: Toggle navigation
+  toggle_theme: Toggle dark mode
+ko:
+  home: 홈
+  people: 구성원
+  professor: 지도교수
+  students: 연구원
+  alumni: 졸업생
+  research: 연구
+  overview: 연구 분야
+  projects: 연구 과제
+  equipment: 연구 장비
+  publications: 논문
+  courses: 강의
+  news: 소식
+  contact: 문의
+  toggle_menu: 메뉴 열기 및 닫기
+  toggle_theme: 다크 모드 전환
