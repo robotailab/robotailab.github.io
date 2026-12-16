@@ -1,0 +1,24 @@
+<li class="d-flex align-items-start flex-wrap gap-3 py-2 border-bottom">
+  <time class="badge text-bg-secondary news-date-badge" datetime="{{ include.item.date | date: '%Y-%m' }}">{{ include.item.date | date: page.news_date }}</time>
+  {% if page.lang == 'ko' and include.item.title_ko %}
+  <div class="flex-grow-1">{{ include.item.title_ko | escape }}</div>
+  {% else %}
+  <div class="flex-grow-1" lang="en">{{ include.item.title | escape }}</div>
+  {% endif %}
+  {% if include.item.photo_link %}
+  <a class="news-link" href="{{ include.item.photo_link | escape }}" aria-label="{{ page.photo_label }}">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 7h3l2-2h6l2 2h3v12H4z"></path>
+      <circle cx="12" cy="13" r="3.5"></circle>
+    </svg>
+  </a>
+  {% endif %}
+  {% if include.item.link %}
+  <a class="news-link" href="{{ include.item.link | escape }}" aria-label="{{ page.link_label }}">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10 13a5 5 0 0 0 7.07 0l3.54-3.54a5 5 0 0 0-7.07-7.07L12 3"></path>
+      <path d="M14 11a5 5 0 0 0-7.07 0L3.39 14.54a5 5 0 0 0 7.07 7.07L12 21"></path>
+    </svg>
+  </a>
+  {% endif %}
+</li>

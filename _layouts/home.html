@@ -59,33 +59,10 @@ layout: default
             <h3>{{ page.news }}</h3>
             <ul class="list-unstyled mb-3">
               {% for item in site.data.news limit:5 %}
-              <li class="d-flex align-items-start flex-wrap gap-3 py-2 border-bottom">
-                <span class="badge text-bg-secondary news-date-badge">{{ item.date | date: page.news_date }}</span>
-                {% if page.lang == 'ko' and item.title_ko %}
-                <div class="flex-grow-1">{{ item.title_ko }}</div>
-                {% else %}
-                <div class="flex-grow-1" lang="en">{{ item.title }}</div>
-                {% endif %}
-                {% if item.photo_link %}
-                <a class="news-link" href="{{ item.photo_link }}" aria-label="{{ page.photo_label }}">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M4 7h3l2-2h6l2 2h3v12H4z"></path>
-                    <circle cx="12" cy="13" r="3.5"></circle>
-                  </svg>
-                </a>
-                {% endif %}
-                {% if item.link %}
-                <a class="news-link" href="{{ item.link }}" aria-label="{{ page.link_label }}">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M10 13a5 5 0 0 0 7.07 0l3.54-3.54a5 5 0 0 0-7.07-7.07L12 3"></path>
-                    <path d="M14 11a5 5 0 0 0-7.07 0L3.39 14.54a5 5 0 0 0 7.07 7.07L12 21"></path>
-                  </svg>
-                </a>
-                {% endif %}
-              </li>
+              {% include news-item.html item=item %}
               {% endfor %}
             </ul>
-            <a class="btn btn-outline-dark" data-theme-btn="outline" href="/news/">{{ page.more_news }}</a>
+            <a class="btn btn-outline-dark" data-theme-btn="outline" href="{{ page.url | append: 'news/' | relative_url }}">{{ page.more_news }}</a>
           </div>
         </div>
       </div>
@@ -101,7 +78,7 @@ layout: default
               {% endfor %}
             </ul>
             <div class="small mb-3">{{ page.contact }}: jhyunoh (at) kw.ac.kr</div>
-            <a class="btn btn-outline-dark" data-theme-btn="outline" href="/contact/">{{ page.contact_button }}</a>
+            <a class="btn btn-outline-dark" data-theme-btn="outline" href="{{ page.url | append: 'contact/' | relative_url }}">{{ page.contact_button }}</a>
           </div>
         </div>
       </div>

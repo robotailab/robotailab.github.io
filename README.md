@@ -1,6 +1,6 @@
 # Robotics & A.I. Lab. (Jekyll + Bootstrap)
 
-Jekyll lab website using Bootstrap styling. Home, People, Research and Publications are available in English and Korean.
+Jekyll lab website using Bootstrap styling. All main navigation pages are available in English and Korean.
 
 ## Korean pages
 
@@ -23,7 +23,12 @@ Both Publications pages use `_data/publications.yml`. Each section has an Englis
 
 ## Courses (YAML)
 
-Edit `/_data/courses.yml` to update the Courses page. This file is the single source of truth.
+Edit `_data/courses.yml` to update the course list and semester visibility in both languages.
+Add each new course title once to the `course_titles` translations in `ko/courses.md`.
+
+## News and contact
+
+Add `title` and `title_ko` to each entry in `_data/news.yml`. The homepage and News page share the same dates, links and photos. When admissions change, update both Contact pages and the recruitment notices on both homepages.
 
 ## Research (YAML)
 
@@ -39,9 +44,9 @@ Edit `/_data/courses.yml` to update the Courses page. This file is the single so
 - Projects: `projects.md`, `ko/projects.md`
 - Equipment: `equipment.md`, `ko/equipment.md`
 - Publications: `publications.md`, `ko/publications.md`
-- Courses: `courses.md`
-- News: `news.md`
-- Contact: `contact.md`
+- Courses: `courses.md`, `ko/courses.md`
+- News: `news.md`, `ko/news.md`
+- Contact: `contact.md`, `ko/contact.md`
 
 ## Data
 

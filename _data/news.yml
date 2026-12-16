@@ -20,138 +20,182 @@
 
 - date: 2026-05-01
   title: "Paper accepted to ASCC on multi-robot navigation with time-varying obstacles."
+  title_ko: "시간에 따라 움직이는 장애물을 고려한 다중 로봇 내비게이션 연구 논문이 ASCC에서 채택되었습니다."
 
 - date: 2026-03-01
   title: "Yeonjin Kim and Anwari Anggra joined the lab as MS students."
+  title_ko: "김연진, Anwari Anggra 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2026-02-01
   title: "Paper accepted to IJHR on biped humanoid robot design."
+  title_ko: "이족보행 휴머노이드 로봇 설계에 관한 논문이 IJHR에 게재 승인되었습니다."
 
 - date: 2025-12-01
   title: "Prof. Oh is on sabbatical leave from Dec. 2025 to Feb. 2027, visiting UIUC."
+  title_ko: "오정현 교수가 2025년 12월부터 2027년 2월까지 연구년을 보내며, 이 기간에 일리노이대학교 어바나-샴페인(UIUC)을 방문합니다."
 
 - date: 2025-11-01
   title: "Prof. Oh received the Kwon Wook-Hyun Young Researcher Paper Award (ICROS)."
+  title_ko: "오정현 교수가 제어로봇시스템학회(ICROS)의 권욱현 젊은 연구자 논문상을 수상했습니다."
   link: "https://www.kw.ac.kr/ko/life/newsletter.jsp?BoardMode=view&DUID=51312&tpage=1"
   photo_link: "/gallery/#galleryEvent-kros-2025"
 
 - date: 2025-10-01
   title: "Paper accepted to IJCAS on multi-object navigation."
+  title_ko: "여러 물체를 찾아 이동하는 로봇 내비게이션 연구 논문이 IJCAS에 게재 승인되었습니다."
 
 - date: 2025-09-01
   title: "Prof. Oh will serve as Associate Editor for ICRA 2026."
+  title_ko: "오정현 교수가 ICRA 2026의 편집위원(Associate Editor)을 맡습니다."
 
 - date: 2025-09-01
   title: "Sangcheol Oh joined the lab as an MS student."
+  title_ko: "오상철 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2025-08-01
   title: "Paper accepted to IEEE Access on thermal-image-based Gaussian splatting."
+  title_ko: "열화상 영상 기반 가우시안 스플래팅 연구 논문이 IEEE Access에 게재 승인되었습니다."
 
 - date: 2025-08-01
   title: "Two papers accepted to ICCAS 2025."
+  title_ko: "ICCAS 2025에서 연구실 논문 2편이 채택되었습니다."
 
 - date: 2025-05-01
   title: "Paper accepted to AIS on adaptive keyframe generation for visual odometry."
+  title_ko: "시각 주행 거리 추정(Visual Odometry)을 위한 적응형 키프레임 생성 연구 논문이 Advanced Intelligent Systems에 게재 승인되었습니다."
 
 - date: 2025-03-01
   title: "Yuri Song and Ida Bagus Dwiweka Naratama joined the lab as MS students."
+  title_ko: "송유리, Ida Bagus Dwiweka Naratama 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2024-11-01
   title: "Paper accepted to IJCAS on lightweight extraction and segmentation for visual SLAM."
+  title_ko: "비주얼 SLAM을 위한 경량 특징 추출 및 영상 분할 기법에 관한 논문이 IJCAS에 게재 승인되었습니다."
 
 - date: 2024-10-01
   title: "Prof. Oh received the Best Reviewer Award (ICROS)."
+  title_ko: "오정현 교수가 제어로봇시스템학회(ICROS)의 논문 심사자상을 수상했습니다."
   link: "https://icros.org/company/sub07_13.asp?sub_param=13"
 
 - date: 2024-10-01
   title: "Paper accepted to IJARS on lidar point inpainting models."
+  title_ko: "라이다 포인트 클라우드의 누락된 영역을 복원하는 모델에 관한 논문이 IJARS에 게재 승인되었습니다."
 
 - date: 2024-09-01
   title: "Prof. Oh will serve as Associate Editor for ICRA 2025."
+  title_ko: "오정현 교수가 ICRA 2025의 편집위원(Associate Editor)을 맡습니다."
 
 - date: 2024-08-01
   title: "Three papers accepted to ICCAS 2024."
+  title_ko: "ICCAS 2024에서 연구실 논문 3편이 채택되었습니다."
 
 - date: 2024-07-01
   title: "Prof. Oh will serve as Associate Editor for ICCAS 2024."
+  title_ko: "오정현 교수가 ICCAS 2024의 편집위원(Associate Editor)을 맡습니다."
 
 - date: 2024-03-01
   title: "Paper accepted to Advanced Intelligent Systems on radiation mapping."
+  title_ko: "방사선 지도 작성에 관한 논문이 Advanced Intelligent Systems에 게재 승인되었습니다."
 
 - date: 2024-03-01
   title: "Beomsu Cho and I Made Putra Arya Winata joined the lab as MS students."
+  title_ko: "조범수, I Made Putra Arya Winata 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2023-10-01
   title: "Prof. Oh will serve as Associate Editor for UR 2024."
+  title_ko: "오정현 교수가 UR 2024의 편집위원(Associate Editor)을 맡습니다."
 
 - date: 2023-10-01
   title: "Paper accepted to IJCAS on monocular visual odometry."
+  title_ko: "단안 카메라 기반 주행 거리 추정 연구 논문이 IJCAS에 게재 승인되었습니다."
 
 - date: 2023-09-01
   title: "Prof. Oh will serve as Associate Editor for ICRA 2024."
+  title_ko: "오정현 교수가 ICRA 2024의 편집위원(Associate Editor)을 맡습니다."
 
 - date: 2023-09-01
   title: "Jinhoon Wang and Donghyun Lee joined the lab as MS students."
+  title_ko: "왕진훈, 이동현 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2023-08-01
   title: "Two papers accepted to ICCAS 2023."
+  title_ko: "ICCAS 2023에서 연구실 논문 2편이 채택되었습니다."
 
 - date: 2023-05-01
   title: "Paper accepted to IEEE Access on RGB-D visual odometry."
+  title_ko: "RGB-D 카메라 기반 주행 거리 추정 연구 논문이 IEEE Access에 게재 승인되었습니다."
 
 - date: 2023-03-01
   title: "Jusang Jeong and Woonghee Lee joined the lab as MS students."
+  title_ko: "정주상, 이웅희 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2022-12-01
   title: "Prof. Oh will serve on the Organizing Committee for ICROS 2023."
+  title_ko: "오정현 교수가 제어로봇시스템학회 학술대회(ICROS 2023)의 조직위원을 맡습니다."
 
 - date: 2022-11-01
   title: "Paper accepted to Remote Sensing on dynamic order picking for multi-UAV systems."
+  title_ko: "여러 드론이 주문에 따라 물품을 수집하는 동적 오더 피킹 기법에 관한 논문이 Remote Sensing에 게재 승인되었습니다."
 
 - date: 2022-09-01
   title: "Prof. Oh will serve as Associate Editor for ICRA 2023."
+  title_ko: "오정현 교수가 ICRA 2023의 편집위원(Associate Editor)을 맡습니다."
 
 - date: 2022-09-01
   title: "Jihoon Jung joined the lab as an MS student."
+  title_ko: "정지훈 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2022-08-01
   title: "Two papers accepted to ICCAS 2022."
+  title_ko: "ICCAS 2022에서 연구실 논문 2편이 채택되었습니다."
 
 - date: 2022-07-01
   title: "Prof. Oh was interviewed in Robot Newspaper."
+  title_ko: "로봇신문에 오정현 교수 인터뷰가 실렸습니다."
   link: "https://www.irobotnews.com/news/articleView.html?idxno=29055"
 
 - date: 2022-07-01
   title: "The lab was featured in the ICROS newsletter."
+  title_ko: "제어로봇시스템학회(ICROS) 소식지에 우리 연구실이 소개되었습니다."
   link: "https://icros.org/board/board.asp?b_code=4013&Action=content&GotoPage=1&B_CATE=BBS41"
 
 - date: 2022-03-01
   title: "Donggil You joined the lab as an MS student."
+  title_ko: "유동길 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2021-12-01
   title: "Paper accepted to Energies on harmonic resonance during energizing primary restorative transmission systems."
+  title_ko: "전력계통 복구 시 송전선로에 전압을 인가하는 과정에서 발생하는 고조파 공진에 관한 논문이 Energies에 게재 승인되었습니다."
 
 - date: 2021-09-01
   title: "The lab won 3rd prize at the 9th F1TENTH Autonomous Grand Prix Virtual Competition (IROS 2021)."
+  title_ko: "연구실이 IROS 2021에서 열린 제9회 F1TENTH 자율주행 그랑프리 가상 대회에서 3위를 차지했습니다."
   link: "https://iros2021.f1tenth.org/results.html"
 
 - date: 2021-09-01
   title: "Paper accepted to Applied Sciences on intelligent voltage control systems."
+  title_ko: "지능형 전압 제어 시스템에 관한 논문이 Applied Sciences에 게재 승인되었습니다."
 
 - date: 2021-09-01
   title: "Paper accepted to Applied Sciences on feature extraction for visual place recognition."
+  title_ko: "시각 기반 장소 인식을 위한 특징 추출 연구 논문이 Applied Sciences에 게재 승인되었습니다."
 
 - date: 2021-07-01
   title: "Paper accepted to Electronics Letters on range-based glass line feature extraction."
+  title_ko: "거리 측정값으로 유리면의 직선 특징을 추출하는 기법에 관한 논문이 Electronics Letters에 게재 승인되었습니다."
 
 - date: 2021-06-01
   title: "Paper accepted to Sensors on condition-invariant robot localization."
+  title_ko: "환경 변화에 강인한 로봇 위치 추정 기법에 관한 논문이 Sensors에 게재 승인되었습니다."
 
 - date: 2021-03-01
   title: "Changwan Han and Hyeongjun Jeon joined the lab as MS students."
+  title_ko: "한창완, 전형준 학생이 석사과정으로 연구실에 합류했습니다."
 
 - date: 2019-09-01
   title: "Paper accepted to Energies on neural network control of battery energy storage systems."
+  title_ko: "배터리 에너지 저장 시스템의 신경망 기반 제어에 관한 논문이 Energies에 게재 승인되었습니다."
 
 - date: 2019-09-01
   title: "Junghyun Oh joined the School of Robotics at Kwangwoon University as an Assistant Professor."
+  title_ko: "오정현 교수가 광운대학교 로봇학부 조교수로 부임했습니다."

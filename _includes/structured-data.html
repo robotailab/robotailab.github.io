@@ -20,7 +20,7 @@
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "Research inquiries and applications",
-        "url": {{ '/contact/' | absolute_url | jsonify }}
+        "url": {{ home_url | append: 'contact/' | absolute_url | jsonify }}
       }
     },
     {

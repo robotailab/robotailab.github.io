@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<section class="news py-5">
+  <div class="container">
+    <h1>{{ page.heading | escape }}</h1>
+    <p class="text-muted mb-4">{{ page.intro | escape }}</p>
+    <ul class="list-unstyled">
+      {% for item in site.data.news %}
+      {% include news-item.html item=item %}
+      {% endfor %}
+    </ul>
+  </div>
+</section>

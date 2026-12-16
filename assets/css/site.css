@@ -64,6 +64,9 @@
 .home-hero:lang(ko),
 .home-hero:lang(ko) ~ section,
 .people:lang(ko),
+.courses:lang(ko),
+.news:lang(ko),
+.contact:lang(ko),
 .research-section:lang(ko),
 .research-section [lang="ko"] {
   word-break: keep-all;
@@ -230,6 +233,10 @@
 .course-badge {
   min-width: 7.5rem;
   text-align: center;
+}
+
+.course-badge:lang(ko) {
+  min-width: 4.5rem;
 }
 
 [data-bs-theme="dark"] .project-badge {
