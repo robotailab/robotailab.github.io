@@ -14,6 +14,7 @@ email_label: 이메일
 research: 연구 분야
 research_url: /ko/research/
 publications: 연구 논문
+publications_url: /ko/publications/
 bio_heading: 소개
 bio: |-
   오정현 교수는 광운대학교 로봇학부 부교수로 로보틱스 및 인공지능 연구실(RAIL)을 이끌고 있습니다.

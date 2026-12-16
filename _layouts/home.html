@@ -20,11 +20,12 @@ layout: default
   </div>
 </section>
 
+{% assign publications_url = page.url | append: 'publications/' | relative_url %}
 <section class="py-4 border-bottom">
   <div class="container">
     <div class="d-flex align-items-center justify-content-between mb-3">
       <h2 class="h4 mb-0">{{ page.highlights }}</h2>
-      <a class="btn btn-outline-secondary btn-sm" href="/publications/">{{ page.publications }}</a>
+      <a class="btn btn-outline-secondary btn-sm" href="{{ publications_url }}">{{ page.publications }}</a>
     </div>
     <div class="row g-4">
       {% for work in site.data.highlights %}
@@ -40,7 +41,7 @@ layout: default
               <span class="badge text-bg-secondary">{{ tag | escape }}</span>
               {% endfor %}
             </div>
-            <a class="btn btn-outline-dark btn-sm" data-theme-btn="outline" href="/publications/">{{ page.read_more }}</a>
+            <a class="btn btn-outline-dark btn-sm" data-theme-btn="outline" href="{{ publications_url }}">{{ page.read_more }}</a>
           </div>
         </div>
       </div>

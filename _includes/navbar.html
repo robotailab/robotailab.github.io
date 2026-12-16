@@ -47,7 +47,7 @@
             <li><a class="dropdown-item" href="{{ home_url | append: 'equipment/' | relative_url }}">{{ nav.equipment }}</a></li>
           </ul>
         </li>
-        <li class="nav-item"><a class="nav-link" href="/publications/">{{ nav.publications }}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ home_url | append: 'publications/' | relative_url }}">{{ nav.publications }}</a></li>
         <li class="nav-item"><a class="nav-link" href="/courses/">{{ nav.courses }}</a></li>
         <li class="nav-item"><a class="nav-link" href="/news/">{{ nav.news }}</a></li>
         <li class="nav-item"><a class="nav-link" href="/contact/">{{ nav.contact }}</a></li>

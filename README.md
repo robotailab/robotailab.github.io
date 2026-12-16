@@ -1,6 +1,6 @@
 # Robotics & A.I. Lab. (Jekyll + Bootstrap)
 
-Jekyll lab website using Bootstrap styling. Home, People and Research are available in English and Korean.
+Jekyll lab website using Bootstrap styling. Home, People, Research and Publications are available in English and Korean.
 
 ## Korean pages
 
@@ -19,7 +19,7 @@ bundle exec jekyll serve
 
 ## Publications (YAML)
 
-Edit `/_data/publications.yml` to update the Publications page. This file is the single source of truth.
+Both Publications pages use `_data/publications.yml`. Each section has an English `title` and a Korean `title_ko`. Add each citation just once, in its original language.
 
 ## Courses (YAML)
 
@@ -38,7 +38,7 @@ Edit `/_data/courses.yml` to update the Courses page. This file is the single so
 - Research: `research.md`, `ko/research.md`
 - Projects: `projects.md`, `ko/projects.md`
 - Equipment: `equipment.md`, `ko/equipment.md`
-- Publications: `publications.md`
+- Publications: `publications.md`, `ko/publications.md`
 - Courses: `courses.md`
 - News: `news.md`
 - Contact: `contact.md`
