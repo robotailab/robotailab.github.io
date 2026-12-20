@@ -1,5 +1,4 @@
 - term: Fall 2025
-  visible: true
   courses:
     - title: Intelligent Unmanned Vehicle Navigation and Operation
       level: Graduate
@@ -11,7 +10,6 @@
       level: Undergraduate
 
 - term: Spring 2025
-  visible: true
   courses:
     - title: Understanding Robot System
       level: Graduate
@@ -25,7 +23,6 @@
       level: Undergraduate
 
 - term: Fall 2024
-  visible: true
   courses:
     - title: Understanding Robot System
       level: Graduate
@@ -41,7 +38,6 @@
       level: Undergraduate
 
 - term: Spring 2024
-  visible: true
   courses:
     - title: Robot Learning
       level: Graduate
@@ -53,7 +49,6 @@
       level: Undergraduate
 
 - term: Fall 2023
-  visible: true
   courses:
     - title: Advanced Intelligent System
       level: Graduate
@@ -65,7 +60,6 @@
       level: Undergraduate
 
 - term: Spring 2023
-  visible: true
   courses:
     - title: Probabilistic Robotics
       level: Graduate

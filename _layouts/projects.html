@@ -49,7 +49,7 @@ layout: default
         {% for project in projects %}
         <tr class="border-top">
           <td class="text-muted fw-semibold project-date">{% include project-period.html project=project %}</td>
-          <td class="project-title-cell">{{ project.title | escape }}</td>
+          <td>{{ project.title | escape }}</td>
           <td class="text-muted project-org-cell">{{ project.agency | escape }}</td>
         </tr>
         {% endfor %}

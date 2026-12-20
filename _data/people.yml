@@ -1,7 +1,6 @@
 - name_en: Junghyun Oh
   role_en: Principal Investigator
   focus_en: Robotics, Artificial Intelligence, Human-Robot Interaction
-  email: junghyun.oh@example.com
   category: faculty
 
 - name_en: I Made Putra Arya Winata
@@ -71,7 +70,6 @@
   name_ko: 한상민
   role_en: PhD Student
   role_ko: 박사과정
-  focus_en: ""
   dept_en: Department of Defense Acquisition
   dept_ko: 방위사업학과
   category: students
@@ -82,7 +80,6 @@
   name_ko: 박성호
   role_en: MS Student
   role_ko: 석사과정
-  focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
   dept_ko: 방산AI로봇융합학과
   category: students
@@ -93,7 +90,6 @@
   name_ko: 조익열
   role_en: MS Student
   role_ko: 석사과정
-  focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
   dept_ko: 방산AI로봇융합학과
   category: students
@@ -104,7 +100,6 @@
   name_ko: 이정봉
   role_en: MS Student
   role_ko: 석사과정
-  focus_en: ""
   dept_en: Department of Robotics
   dept_ko: 로봇학과
   category: students
@@ -115,7 +110,6 @@
   name_ko: 신경태
   role_en: PhD Student
   role_ko: 박사과정
-  focus_en: ""
   dept_en: Department of Defense AI & Robot Convergence
   dept_ko: 국방AI로봇융합학과
   category: students
@@ -126,7 +120,6 @@
   name_ko: 민경율
   role_en: MS Student
   role_ko: 석사과정
-  focus_en: ""
   dept_en: Department of Defense AI & Robot Convergence
   dept_ko: 국방AI로봇융합학과
   category: students
@@ -137,7 +130,6 @@
   name_ko: 장광순
   role_en: MS Student
   role_ko: 석사과정
-  focus_en: ""
   dept_en: Department of Defense Industry AI & Robot Convergence
   dept_ko: 방산AI로봇융합학과
   category: students
@@ -221,7 +213,6 @@
   role_en: MS (Feb 2026)
   role_ko: 석사 졸업 (2026년 2월)
   focus_en: Environment-Adaptive Exploration Leveraging Trajectory Acquired Information for Active Reconstruction
-  email: alumni@example.com
   category: alumni
 
 - name_en: Donghyun Lee
@@ -229,7 +220,6 @@
   role_en: MS (Aug 2025)
   role_ko: 석사 졸업 (2025년 8월)
   focus_en: Adaptive Keyframe Generation Method for Improving Visual Odometry in High Speed Motion
-  email: alumni@example.com
   category: alumni
 
 - name_en: Jinhoon Wang
@@ -237,7 +227,6 @@
   role_en: MS (Aug 2025)
   role_ko: 석사 졸업 (2025년 8월)
   focus_en: 3D Gaussian Splatting Method for Thermal image based Novel-view Synthesis
-  email: alumni@example.com
   category: alumni
 
 - name_en: Woonghee Lee
@@ -245,7 +234,6 @@
   role_en: MS (Aug 2025)
   role_ko: 석사 졸업 (2025년 8월)
   focus_en: Target Prioritization and Cost Map-Aware Planning for Multi Object Navigation
-  email: alumni@example.com
   category: alumni
 
 - name_en: Jusang Jeong
@@ -253,7 +241,6 @@
   role_en: MS (Feb 2025)
   role_ko: 석사 졸업 (2025년 2월)
   focus_en: Event-based Gaussian Splatting for 3D Reconstruction
-  email: alumni@example.com
   category: alumni
 
 - name_en: Jihoon Jung
@@ -261,7 +248,6 @@
   role_en: MS (Feb 2025)
   role_ko: 석사 졸업 (2025년 2월)
   focus_en: 3D Radiation Mapping using Gaussian Process Regression with Intensity Projection
-  email: alumni@example.com
   category: alumni
 
 - name_en: Donggil You
@@ -269,7 +255,6 @@
   role_en: MS (Feb 2024)
   role_ko: 석사 졸업 (2024년 2월)
   focus_en: Enhancing Low-light Images for Monocular Visual Odometry in Various Lighting Conditions
-  email: alumni@example.com
   category: alumni
 
 - name_en: Hyeongjun Jeon
@@ -277,7 +262,6 @@
   role_en: MS (Feb 2023)
   role_ko: 석사 졸업 (2023년 2월)
   focus_en: RGB-D Visual SLAM Using Static Parts Toward Dynamic Environments
-  email: alumni@example.com
   category: alumni
 
 - name_en: Changwan Han
@@ -285,5 +269,4 @@
   role_en: MS (Feb 2023)
   role_ko: 석사 졸업 (2023년 2월)
   focus_en: Moving Object Removal and Point Cloud Inpainting for 3D LiDAR SLAM in Dynamic Environments
-  email: alumni@example.com
   category: alumni

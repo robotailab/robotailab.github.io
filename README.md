@@ -23,7 +23,7 @@ Both Publications pages use `_data/publications.yml`. Each section has an Englis
 
 ## Courses (YAML)
 
-Edit `_data/courses.yml` to update the course list and semester visibility in both languages.
+Edit `_data/courses.yml` to update both languages. Semesters are shown by default; set `visible: false` to hide one.
 Add each new course title once to the `course_titles` translations in `ko/courses.md`.
 
 ## News and contact

@@ -6,30 +6,28 @@ layout: default
     <h1>{{ page.title | escape }}</h1>
     <p class="text-muted mb-4">{{ page.intro | escape }}</p>
 
-    <div class="row g-4">
+    <div class="vstack gap-4">
       {% for semester in site.data.courses %}
       {% if semester.visible == false %}{% continue %}{% endif %}
       {% assign term = semester.term | split: ' ' %}
-      {% assign season = term | first %}
-      <div class="col-12">
-        <div class="card">
-          <div class="card-body">
-            <h2 class="h5 mb-3">
-              {% if page.semesters[season] %}
-              {{ term | last }}학년도 {{ page.semesters[season] }}
-              {% else %}
-              {{ semester.term | escape }}
-              {% endif %}
-            </h2>
-            <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
-              {% for course in semester.courses %}
-              <li class="d-flex align-items-center gap-2">
-                <strong class="me-auto">{{ page.course_titles[course.title] | default: course.title | escape }}</strong>
-                <span class="badge course-badge rounded-pill ms-1 {% if course.level == 'Graduate' %}text-bg-dark course-badge-graduate{% else %}text-bg-secondary{% endif %}">{{ page.levels[course.level] | default: course.level | escape }}</span>
-              </li>
-              {% endfor %}
-            </ul>
-          </div>
+      {% assign semester_label = page.semesters[term.first] %}
+      <div class="card">
+        <div class="card-body">
+          <h2 class="h5 mb-3">
+            {% if semester_label %}
+            {{ term.last }}학년도 {{ semester_label }}
+            {% else %}
+            {{ semester.term | escape }}
+            {% endif %}
+          </h2>
+          <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+            {% for course in semester.courses %}
+            <li class="d-flex align-items-center gap-2">
+              <strong class="me-auto">{{ page.course_titles[course.title] | default: course.title | escape }}</strong>
+              <span class="badge course-badge rounded-pill ms-1 {% if course.level == 'Graduate' %}text-bg-dark course-badge-graduate{% else %}text-bg-secondary{% endif %}">{{ page.levels[course.level] | default: course.level | escape }}</span>
+            </li>
+            {% endfor %}
+          </ul>
         </div>
       </div>
       {% endfor %}

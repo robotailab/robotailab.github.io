@@ -9,10 +9,6 @@ exclude:
   - AGENTS.md
   - README.md
 
-collections:
-  pages:
-    output: true
-
 defaults:
   - scope:
       path: ""
