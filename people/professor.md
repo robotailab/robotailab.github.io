@@ -34,7 +34,7 @@ sections:
     entries:
       - Associate Editor, IEEE International Conference on Robotics and Automation (ICRA) 2023-2027
       - Elected Council Member, Institute of Control, Robotics and Systems (2025–2026, 2027–2028)
-      - International Cooperation Director, Information and Control Society, Korean Institute of Electrical Engineers (2027)
+      - General Affairs Director, Information and Control Society, Korean Institute of Electrical Engineers (2027)
       - Associate Editor, International Conference on Control, Automation and Systems (ICCAS) 2024
       - Associate Editor, International Conference on Ubiquitous Robots (UR) 2024
       - Organizing Committee, ICROS Annual Conference 2023

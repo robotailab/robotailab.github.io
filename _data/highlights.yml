@@ -1,5 +1,12 @@
+- image: /assets/img/ij31.png
+  title: Transforming explicit map prediction into uncertainty exploration for object goal navigation
+  summary: We use uncertainty in a robot’s map predictions to guide its search for a target object. The robot chooses where to explore next based on where it can learn the most about its surroundings.
+  tags: [Object-Goal Navigation, Uncertainty-Guided Exploration]
+  alt:
+    en: A red path traces the robot’s movement. A blue dot marks its next exploration goal in an area of high map uncertainty.
+    ko: 로봇이 이동한 경로는 빨간색으로, 지도 예측의 불확실성이 높아 다음 탐색 목표로 선택한 지점은 파란 점으로 표시한 지도
+
 - image: /assets/img/ij30.png
-  contain: true
   title: Noise-aware event-based image reconstruction using 3D Gaussian splatting under degraded imaging conditions
   summary: We study noise-aware image reconstruction from event data using 3D Gaussian splatting under degraded imaging conditions.
   tags: [Event-Based Vision, 3D Gaussian Splatting]
@@ -8,18 +15,9 @@
     ko: 로더, 의자, 화분의 컬러 영상과 이벤트 데이터, 복원한 흑백 영상 비교
 
 - image: /assets/img/ij29.png
-  contain: true
   title: Priority-aware human-in-the-loop replanning for instruction-conditioned object retrieval in dynamic fire environments
   summary: We propose PA-HITL, a replanning framework that asks users to approve retrieval order changes when predicted fire risk conflicts with their instructions, preserving user priorities while improving safety.
   tags: [Human-in-the-Loop, Disaster Robotics]
   alt:
     en: PA-HITL object retrieval timeline showing user acceptance and rejection of replanning suggestions as fire risk changes
     ko: 화재 위험이 변할 때 사용자가 PA-HITL의 물체 회수 순서 변경 제안을 수락하거나 거절하는 과정
-
-- image: /assets/img/ij28.png
-  title: Uncertainty-calibrated Hamilton-Jacobi value learning for safe crowd navigation
-  summary: We combine pedestrian prediction, learned Hamilton-Jacobi reachability, and conformal uncertainty calibration within MPC to enable efficient and reliable navigation in dense and out-of-distribution crowds.
-  tags: [Safe Navigation, HJ Reachability]
-  alt:
-    en: Prediction-conditioned reachability framework for safe crowd navigation
-    ko: 보행자의 움직임을 예측하고 도달 가능성을 분석해 군중 속에서 안전한 경로를 찾는 과정
