@@ -3,6 +3,8 @@
   title_ko: 국제 학술지
   items:
     - year: 2026
+      text: 'Ida Bagus Dwiweka Naratama, I Made Putra Arya Winata, Sangcheol Oh, Yuri Song, and Junghyun Oh*, "Transforming explicit map prediction into uncertainty exploration for object goal navigation," <em>International Journal of Control, Automation and Systems</em>, accepted.'
+    - year: 2026
       text: 'Yuri Song, Yeonjin Kim, and Junghyun Oh*, "Priority-aware human-in-the-loop replanning for instruction-conditioned object retrieval in dynamic fire environments," <em>International Journal of Control, Automation and Systems</em>, accepted.'
     - year: 2026
       text: 'I Made Putra Arya Winata and Junghyun Oh*, "Uncertainty-calibrated Hamilton-Jacobi value learning for safe crowd navigation," <em>IEEE Robotics and Automation Letters</em>, vol. 11, no. 11, pp. 13143–13150, Nov. 2026.'
