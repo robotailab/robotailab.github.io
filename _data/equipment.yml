@@ -204,6 +204,18 @@ sensors:
     tags:
       - 2D LiDAR
 other_equipment:
+  # Case: https://phanteks.com/product/enthoo-pro-2-server-v2-black/
+  # Image source: https://phanteks.com/wp-content/uploads/2026/01/Enthoo_Pro-2_Server_v2_Black_01-800x800.webp
+  - name: RAIL Dual RTX 5090 Server
+    maker: RAIL
+    model: Dual RTX 5090 Server
+    year_label: "2026"
+    image: /assets/img/equipment/dualrtx5090.webp
+    alt: Black Phanteks Enthoo Pro 2 Server V2 case for RAIL’s dual RTX 5090 server
+    alt_ko: RTX 5090 두 장을 장착한 RAIL 서버의 검은색 Phanteks Enthoo Pro 2 Server V2 케이스
+    tags:
+      - Computing
+      - Multi-GPU
   - name: NVIDIA Jetson Orin Nano
     maker: NVIDIA
     model: Jetson Orin Nano
