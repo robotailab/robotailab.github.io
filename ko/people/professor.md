@@ -36,10 +36,10 @@ sections:
       - IEEE International Conference on Robotics and Automation (ICRA) 편집위원 (2023–2027년)
       - 제어로봇시스템학회 선출직 평의원 (2025–2026, 2027-2028년)
       - 대한전기학회 정보 및 제어 부문회 총무이사 (2027년)
+      - 제어로봇시스템학회지 편집위원 (2022년 – 현재)
       - International Conference on Control, Automation and Systems (ICCAS) 편집위원 (2024년)
       - International Conference on Ubiquitous Robots (UR) 편집위원 (2024년)
       - 제어로봇시스템학회 학술대회 조직위원 (2023년)
-      - 제어로봇시스템학회 편집위원 (2022년 – 현재)
       - IEEE Robotics and Automation Letters (RA-L) 논문 심사위원
       - IEEE International Conference on Robotics and Automation (ICRA) 논문 심사위원
       - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 논문 심사위원
